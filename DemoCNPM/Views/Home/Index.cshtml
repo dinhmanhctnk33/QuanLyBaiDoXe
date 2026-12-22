@@ -1,0 +1,115 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/management.css" />
+}
+<main class="main-content">
+    <!-- TOPBAR -->
+    <header class="topbar">
+        <h2 class="page-title">Tổng quan</h2>
+        <div class="topbar-right">
+            <i class="far fa-bell icon-btn"></i>
+            <div class="time-box">
+                <div class="time"></div>
+                <div class="date"></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-scroll">
+        <!-- WELCOME BANNER -->
+        <div class="welcome-banner">
+            <div class="banner-text">
+                <p>Xin chào,</p>
+                <h1>Nhân viên xuất sắc nhất năm 👋</h1>
+                <span>Hệ thống quản lý bãi gửi xe đang hoạt động bình thường.</span>
+            </div>
+            <div class="banner-logo">P</div>
+        </div>
+
+        <!-- STATS GRID -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="card-icon blue"><i class="fas fa-car"></i></div>
+                <div class="card-value" id="stat-xe-dang-gui"></div>
+                <div class="card-label">Xe đang gửi</div>
+                <div class="card-sub">Hiện tại</div>
+            </div>
+            <div class="stat-card">
+                <div class="card-icon green"><i class="fas fa-chart-line"></i></div>
+                <div class="card-value" id="stat-doanh-thu"></div>
+                <div class="card-label">Doanh thu hôm nay</div>
+                <div class="card-sub">VND</div>
+            </div>
+            <div class="stat-card">
+                <div class="card-icon purple"><i class="fas fa-id-card"></i></div>
+                <div class="card-value" id="stat-ve-thang"></div>
+                <div class="card-label">Vé tháng đang dùng</div>
+                <div class="card-sub">Đang hoạt động</div>
+            </div>
+            <div class="stat-card">
+                <div class="card-icon orange"><i class="fas fa-clock"></i></div>
+                <div class="card-value" id="stat-ve-sap-het"></div>
+                <div class="card-label">Vé tháng sắp hết</div>
+                <div class="card-sub">Trong 7 ngày tới</div>
+            </div>
+        </div>
+
+        <!-- QUICK ACCESS SECTION -->
+        <h3 class="section-title">TRUY CẬP NHANH</h3>
+        <div class="quick-grid">
+            <a asp-controller="Manage" asp-action="Infor">
+                <div class="quick-card">
+                    <div class="quick-top">
+                        <div class="card-icon blue"><i class="fas fa-car"></i></div>
+                        <i class="fas fa-external-link-alt arrow-link"></i>
+                    </div>
+                    <h4>Nhập thông tin xe</h4>
+                    <p>Ghi nhận xe vào/ra bãi</p>
+                </div>
+            </a>
+            <a asp-controller="Manage" asp-action="Rev">
+                <div class="quick-card">
+                    <div class="quick-top">
+                        <div class="card-icon green"><i class="fas fa-chart-line"></i></div>
+                        <i class="fas fa-external-link-alt arrow-link"></i>
+                    </div>
+                    <h4>Quản lý Doanh thu</h4>
+                    <p>Xem báo cáo thu chi</p>
+                </div>
+            </a>
+            <a asp-controller="Manage" asp-action="MonthlyTicket">
+                <div class="quick-card">
+                    <div class="quick-top">
+                        <div class="card-icon purple"><i class="fas fa-id-card"></i></div>
+                        <i class="fas fa-external-link-alt arrow-link"></i>
+                    </div>
+                    <h4>Quản lý Vé tháng</h4>
+                    <p>Theo dõi khách hàng vé tháng</p>
+                </div>
+            </a>
+            <a asp-controller="Category" asp-action="Category">
+                <div class="quick-card">
+                    <div class="quick-top">
+                        <div class="card-icon orange"><i class="fas fa-cog"></i></div>
+                        <i class="fas fa-external-link-alt arrow-link"></i>
+                    </div>
+                    <h4>Cài đặt giá</h4>
+                    <p>Cấu hình giá giữ xe</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- EMPTY STATE NOTICE -->
+        <div class="empty-notice">
+            Thống kê chi tiết sẽ được cập nhật sau khi bạn thêm dữ liệu xe và cài đặt giá giữ xe.
+        </div>
+    </div>
+</main>
+</div>
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.min.js"></script>
+    <script src="~/js/CapNhat.js"></script>
+    <script src="~/js/Gio.js"></script>
+}

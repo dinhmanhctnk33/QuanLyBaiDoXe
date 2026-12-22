@@ -1,0 +1,400 @@
+﻿@{
+    ViewData["Title"] = "Quản lý vé tháng";
+}
+@model IEnumerable<DemoCNPM.Models.VeThang>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/MonthlyTicket.css" />
+}
+
+<div class="monthly-ticket-container p-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h4 class="fw-bold mb-1"><i class="fas fa-id-card-alt me-2 text-primary"></i>QUẢN LÝ VÉ THÁNG</h4>
+            <p class="text-muted small mb-0">Hệ thống quản lý khách hàng đăng ký gửi xe định kỳ</p>
+        </div>
+        <div class="d-flex gap-2">
+            <button class="btn btn-primary fw-bold px-4" data-bs-toggle="modal" data-bs-target="#modalAddTicket" style="background-color: #003d82; border-radius: 8px;">
+                <i class="fas fa-plus me-1"></i> Đăng ký vé mới
+            </button>
+            <button class="btn btn-white border px-4 shadow-sm" style="border-radius: 8px; background: white;">
+                <i class="fas fa-file-excel me-1 text-success"></i> Xuất Excel
+            </button>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-4">
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm border-start border-primary border-5 py-3 stat-card">
+                <div class="card-body">
+                    <div class="text-muted small fw-bold text-uppercase">Tổng vé tháng</div>
+                    <h2 class="fw-bold mb-0 mt-1">@ViewBag.TotalTickets.ToString("N0")</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm border-start border-warning border-5 py-3 stat-card">
+                <div class="card-body">
+                    <div class="text-muted small fw-bold text-uppercase">Sắp hết hạn (7 ngày)</div>
+                    <h2 class="fw-bold mb-0 mt-1 text-warning">@ViewBag.ExpiringSoon</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm border-start border-danger border-5 py-3 stat-card">
+                <div class="card-body">
+                    <div class="text-muted small fw-bold text-uppercase">Đã hết hạn</div>
+                    <h2 class="fw-bold mb-0 mt-1 text-danger">@ViewBag.Expired</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card border-0 shadow-sm p-4" style="border-radius: 15px;">
+        <form asp-action="MonthlyTicket" method="get">
+            <div class="row g-3 mb-4 align-items-center">
+                <div class="col-md-6">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text"
+                               name="searchString"
+                               id="txtSearch"
+                               class="form-control custom-input"
+                               value="@ViewBag.CurrentSearch"
+                               placeholder="Tìm biển số, tên khách hàng...">
+                    </div>
+                </div>
+
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-dark w-100 py-2 fw-bold" style="border-radius: 10px;">
+                        <i class="fas fa-search me-1"></i> Tìm kiếm
+                    </button>
+                </div>
+
+                @if (!string.IsNullOrEmpty(ViewBag.CurrentSearch))
+                {
+                    <div class="col-md-2">
+                        <a asp-action="MonthlyTicket" class="btn btn-outline-secondary w-100 py-2" style="border-radius: 10px;">
+                            Xóa lọc
+                        </a>
+                    </div>
+                }
+            </div>
+        </form>
+
+    </div>
+
+    <div class="table-responsive" style="max-height: calc(100vh - 380px) !important; overflow-y: auto !important; overflow-x: hidden; height: auto !important;">
+            <table class="table align-middle custom-table">
+                <thead>
+                    <tr>
+                        <th>Biển số & Khách hàng</th>
+                        <th>Loại xe</th>
+                        <th>Thời gian</th>
+                        <th>Trạng thái</th>
+                        <th class="text-end">Giá tiền</th>
+                        <th class="text-center">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        var lastInvoice = item.HoaDonVeThangs?.OrderByDescending(h => h.NgayThanhToan).FirstOrDefault();
+                        <tr>
+                            <td>
+                                <div class="fw-bold text-dark">@item.BienSoXe</div>
+                                <div class="text-muted small">@item.TenKhachHang - @item.SoDienThoai</div>
+                            </td>
+                            <td><span class="badge bg-info-light">@item.LoaiXe?.TenLoai</span></td>
+                            <td>
+                                <div class="small">Tới: @item.NgayHetHan.ToString("dd/MM/yyyy")</div>
+                            </td>
+                            <td>
+                                @if (item.NgayHetHan < DateTime.Now.Date)
+                                {
+                                    <span class="badge bg-danger-light">Đã hết hạn</span>
+                                }
+                                else if (item.NgayHetHan <= DateTime.Now.Date.AddDays(7))
+                                {
+                                    <span class="badge bg-warning-light">Sắp hết hạn</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success-light">Còn hạn</span>
+                                }
+                            </td>
+                            <td class="fw-bold text-end">
+                                @(lastInvoice?.SoTien.ToString("N0") ?? "0")đ
+                            </td>
+                            <td class="text-center">
+                                <div class="d-flex justify-content-center gap-1">
+                                    <button class="btn-action" onclick="openViewModal('@item.MaVeThang')"><i class="far fa-eye"></i></button>
+                                    <button class="btn-action" onclick="openGiaHan('@item.MaVeThang', '@item.BienSoXe')"><i class="fas fa-sync-alt"></i></button>
+                                    <button class="btn-action text-danger" onclick="openDeleteModal('@item.MaVeThang', '@item.BienSoXe')"><i class="far fa-trash-alt"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modalAddTicket" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg" style="border-radius: 15px;">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="fw-bold"><i class="fas fa-plus-circle me-2 text-primary"></i>Đăng ký vé mới</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form asp-action="CreateMonthlyTicket" method="post">
+                <div class="modal-body p-4">
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Tên khách hàng</label>
+                        <input type="text" name="TenKhachHang" class="form-control custom-input-modal" placeholder="Nhập tên khách hàng" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Số điện thoại</label>
+                        <input type="text" name="SoDienThoai" class="form-control custom-input-modal" placeholder="Nhập số điện thoại">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Biển số xe</label>
+                        <input type="text" name="BienSoXe" class="form-control custom-input-modal" placeholder="VD: 30A-123.45" required>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label small fw-bold">Loại xe</label>
+                            <select name="MaLoaiXe" class="form-select custom-input-modal" asp-items="ViewBag.MaLoaiXe">
+                                <option value="">-- Chọn loại xe --</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label small fw-bold">Số tháng đăng ký</label>
+                            <input type="number" name="SoThang" class="form-control custom-input-modal" value="1" min="1">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn btn-light px-4" data-bs-dismiss="modal">Hủy</button>
+                    <button type="submit" class="btn btn-primary px-4 fw-bold" style="background-color: #003d82;">Tạo vé</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modalViewTicket" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 shadow-lg" style="border-radius: 15px;">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="fw-bold"><i class="fas fa-id-card me-2 text-info"></i>Chi tiết vé tháng</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <div class="row g-3">
+                    <div class="col-md-6 border-end">
+                        <h6 class="text-primary fw-bold mb-3 small">THÔNG TIN CHỦ XE</h6>
+                        <p class="small text-muted mb-0">Họ tên:</p>
+                        <p id="viewTenKH" class="fw-bold mb-2">-</p>
+                        <p class="small text-muted mb-0">Số điện thoại:</p>
+                        <p id="viewSDT" class="fw-bold mb-2">-</p>
+                        <p class="small text-muted mb-0">Biển số:</p>
+                        <span id="viewBienSo" class="badge bg-dark fs-6 mt-1">-</span>
+                    </div>
+                    <div class="col-md-6 ps-md-4">
+                        <h6 class="text-primary fw-bold mb-3 small">GÓI DỊCH VỤ</h6>
+                        <p class="small text-muted mb-0">Loại xe:</p>
+                        <p id="viewLoaiXe" class="fw-bold mb-2">-</p>
+                        <p class="small text-muted mb-0">Hạn dùng:</p>
+                        <p id="viewNgayHetHan" class="fw-bold mb-2">-</p>
+                        <div id="viewStatusBadge"></div>
+                    </div>
+                </div>
+                <hr class="my-4 opacity-25">
+                <h6 class="fw-bold mb-3 small"><i class="fas fa-history me-2"></i>LỊCH SỬ GIA HẠN</h6>
+                <div class="table-responsive" style="max-height: 200px; border-radius: 10px;">
+                    <table class="table table-sm table-hover align-middle">
+                        <thead class="table-light">
+                            <tr class="small text-muted">
+                                <th>Ngày đóng</th>
+                                <th>Thời hạn</th>
+                                <th class="text-end">Số tiền</th>
+                            </tr>
+                        </thead>
+                        <tbody id="listHoaDon"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="modal-footer border-0">
+                <button type="button" class="btn btn-secondary px-4 fw-bold" data-bs-dismiss="modal" style="border-radius: 8px;">Đóng</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modalGiaHan" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg" style="border-radius: 15px;">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="fw-bold"><i class="fas fa-history me-2 text-primary"></i>Gia hạn vé tháng</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <form id="formGiaHanVe">
+                <div class="modal-body p-4">
+                    <input type="hidden" id="giaHanMaVeThang" name="maVeThang" />
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Mã vé đang chọn</label>
+                        <input type="text" id="displayMaVeGiaHan" class="form-control custom-input-modal" style="background-color: #f8f9fa;" readonly>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-12 mb-3">
+                            <label class="form-label small fw-bold">Số tháng gia hạn thêm</label>
+                            <input type="number" id="giaHanSoThang" name="soThang" class="form-control custom-input-modal" value="1" min="1" required>
+                        </div>
+                    </div>
+
+                    <div class="p-3 bg-light" style="border-radius: 10px;">
+                        <small class="text-muted d-block">Lưu ý: Ngày hết hạn mới sẽ được cộng dồn tiếp nối vào ngày hết hạn cũ của vé.</small>
+                    </div>
+                </div>
+
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn btn-light px-4" data-bs-dismiss="modal">Hủy</button>
+                    <button type="button" onclick="submitGiaHan()" class="btn btn-primary px-4 fw-bold" style="background-color: #003d82; border: none;">Xác nhận thanh toán</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modalDeleteTicket" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 400px;">
+        <div class="modal-content border-0 shadow-lg" style="border-radius: 15px;">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="fw-bold"><i class="fas fa-exclamation-triangle me-2 text-danger"></i>Xác nhận xóa</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4 text-center">
+                <div class="mb-3">
+                    <i class="fas fa-trash-alt fa-3x text-danger opacity-25"></i>
+                </div>
+                <p class="mb-1 fw-bold">Bạn có chắc chắn muốn xóa vé này?</p>
+                <p class="small text-muted">Dữ liệu xe <span id="delBienSo" class="text-danger fw-bold"></span> và lịch sử hóa đơn liên quan sẽ bị xóa vĩnh viễn.</p>
+
+                <input type="hidden" id="delMaVeThang" />
+            </div>
+            <div class="modal-footer border-0 pt-0 d-flex justify-content-center pb-4">
+                <button type="button" class="btn btn-light px-4" data-bs-dismiss="modal">Hủy bỏ</button>
+                <button type="button" onclick="executeDelete()" class="btn btn-danger px-4 fw-bold shadow-sm">Đồng ý xóa</button>
+            </div>
+        </div>
+    </div>
+</div>
+@* <div class="modal fade" id="veThangModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content shadow">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">CHI TIẾT VÉ THÁNG</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="text-center mb-4">
+                    <i class="fas fa-id-card fa-3x text-primary"></i>
+                    <h3 class="mt-2" id="displayBienSo">---</h3>
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Mã vé:</span> <b id="displayMaVe"></b>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Ngày đăng ký:</span> <span id="displayNgayDK"></span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between text-danger">
+                        <span>Ngày hết hạn:</span> <b id="displayNgayHH"></b>
+                    </li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                <button type="button" class="btn btn-primary" onclick="window.print()">In vé</button>
+            </div>
+        </div>
+    </div>
+</div> *@
+<div class="modal fade" id="veThangModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content shadow-lg border-0" style="border-radius: 15px;">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="modal-title fw-bold text-dark">
+                    <i class="fas fa-address-card text-info me-2"></i>Chi tiết vé tháng
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body px-4">
+                <div class="row mt-3">
+                    <div class="col-md-6 border-end">
+                        <h6 class="text-primary fw-bold text-uppercase small mb-3">Thông tin chủ xe</h6>
+                        <div class="mb-2">
+                            <label class="text-muted small d-block">Họ tên:</label>
+                            <b id="displayHoTen" class="fs-6">Chưa có tên</b>
+                        </div>
+                        <div class="mb-2">
+                            <label class="text-muted small d-block">Số điện thoại:</label>
+                            <b id="displaySDT" class="fs-6">Chưa có SĐT</b>
+                        </div>
+                        <div class="mb-2">
+                            <label class="text-muted small d-block">Biển số:</label>
+                            <span id="displayBienSo" class="badge bg-dark fs-6 mt-1 px-3 py-2" style="font-family: 'Consolas', monospace;">---</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 ps-md-4">
+                        <h6 class="text-primary fw-bold text-uppercase small mb-3">Gói dịch vụ</h6>
+                        <div class="mb-2">
+                            <label class="text-muted small d-block">Loại xe:</label>
+                            <b id="displayLoaiXe" class="fs-6">-</b>
+                        </div>
+                        <div class="mb-2">
+                            <label class="text-muted small d-block">Hạn dùng:</label>
+                            <b id="displayNgayHH" class="fs-6 text-dark">00/00/0000</b>
+                        </div>
+                        <div id="displayStatusContainer" class="mt-2">
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-4 opacity-50">
+
+                <div class="history-section">
+                    <h6 class="fw-bold small mb-3"><i class="fas fa-history me-2"></i>LỊCH SỬ GIA HẠN</h6>
+                    <div class="table-responsive">
+                        <table class="table table-sm table-hover align-middle text-center">
+                            <thead class="table-light">
+                                <tr class="small text-muted">
+                                    <th>Ngày đóng</th>
+                                    <th>Thời hạn</th>
+                                    <th class="text-end">Số tiền</th>
+                                </tr>
+                            </thead>
+                            <tbody id="displayHistoryBody" class="small">
+                                <tr>
+                                    <td colspan="3" class="text-muted py-3">Không có lịch sử gia hạn</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer border-0">
+                <button type="button" class="btn btn-light px-4 fw-bold text-muted" data-bs-dismiss="modal">Đóng</button>
+                <button type="button" class="btn btn-primary px-4 fw-bold" onclick="window.print()">
+                    <i class="fas fa-print me-2"></i>In vé
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

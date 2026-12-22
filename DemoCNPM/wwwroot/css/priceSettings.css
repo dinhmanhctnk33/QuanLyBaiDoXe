@@ -1,0 +1,222 @@
+﻿:root {
+    font-family: 'Inter', sans-serif;
+}
+.settings-page {
+    background-color: #f1f4f9;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* Header & Icons */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-settings-orange {
+    background: #fff1eb;
+    color: #ff7043;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.header-titles h1 {
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0;
+    color: #1e293b;
+}
+
+.header-titles p {
+    font-size: 13px;
+    color: #94a3b8;
+    margin: 0;
+}
+
+.btn-save-blue {
+    background: #0045a5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* Banner */
+.info-banner-light {
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: #2563eb;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+/* Bảng */
+.white-card-container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+}
+
+.table-header-row {
+    display: flex;
+    font-size: 11px;
+    font-weight: 700;
+    color: #94a3b8;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f8fafc;
+}
+
+.table-body-row {
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #f8fafc;
+}
+
+.col-vehicle {
+    flex: 3;
+}
+
+.col-price {
+    flex: 2;
+    text-align: center;
+}
+
+.col-action {
+    flex: 1;
+    text-align: right;
+}
+
+.v-flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.v-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.bg-green-light {
+    background: #ecfdf5;
+}
+
+.text-green {
+    color: #10b981;
+}
+
+.bg-purple-light {
+    background: #f5f3ff;
+}
+
+.text-purple {
+    color: #8b5cf6;
+}
+
+.bg-blue-light {
+    background: #eff6ff;
+}
+
+.text-blue {
+    color: #3b82f6;
+}
+
+.v-name {
+    display: block;
+    font-weight: 700;
+    font-size: 15px;
+    color: #1e293b;
+}
+
+.v-sub {
+    display: block;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.price-bold {
+    font-weight: 800;
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.icon-pencil {
+    color: #cbd5e1;
+    cursor: pointer;
+}
+
+/* 4 Mini Cards */
+.row-cards-container {
+    display: flex;
+    gap: 20px;
+}
+
+.mini-card {
+    flex: 1;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+}
+
+.mini-title {
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-green .mini-title {
+    color: #10b981;
+}
+
+.card-purple .mini-title {
+    color: #8b5cf6;
+}
+
+.card-purple-blue .mini-title {
+    color: #6366f1;
+}
+
+.mini-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+    .mini-row strong {
+        color: #1e293b;
+    }
+
+    .mini-row.last strong {
+        color: #f97316;
+    }
+/* Màu cam cho giá tháng */

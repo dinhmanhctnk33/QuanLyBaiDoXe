@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+@RenderSection("Styles", required: false)
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Quản lý bãi xe</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="~/css/dashboard.css">
+</head>
+<body>
+    @* <div style="background: yellow; color: black; padding: 5px; font-size: 12px; position: fixed; top: 0; z-index: 9999;">
+        DEBUG: Tên = @User.Identity.Name | Role = @User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value
+    </div> *@
+    <div class="app-wrapper" style="display: flex; width: 100vw; height: 100vh; overflow: hidden;">
+        <aside class="sidebar" style="width: 260px; flex-shrink: 0; background: #041221;">
+            @* Nội dung menu nằm đây *@
+            <nav class="sidebar">
+                <div class="sidebar-header">
+                    <div class="logo-icon">P</div>
+                    <div class="logo-text">
+                        Bãi Gửi Xe
+                        <span>Quản lý thông minh</span>
+                    </div>
+                    <i class="fas fa-times close-btn"></i>
+                </div>
+                <div class="menu-label">MENU</div>
+                <a asp-area="" asp-controller="Home" asp-action="Index" class="nav-link active">
+                    <i class="fas fa-th-large"></i> Tổng quan
+                </a>
+                <div class="menu-group">
+                    <div class="group-header">
+                        <span><i class="fas fa-car-side"></i> Quản lý</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </div>
+                    <div class="sub-menu">
+                        @* Sửa thành "Nhân viên" *@
+                        @if (User.IsInRole("Nhân viên") || User.IsInRole("Admin"))
+                        {
+                            <a asp-area="" asp-controller="Manage" asp-action="Infor"><i class="fas fa-angle-right"></i> Nhập thông tin xe</a>
+                        }
+                        @* Sửa thành "Quản lý" *@
+                        @if (User.IsInRole("Quản lý") || User.IsInRole("Admin"))
+                        {
+                            <a asp-area="" asp-controller="Manage" asp-action="Rev"><i class="fas fa-chart-line"></i> Quản lý Doanh thu</a>
+                        }
+                        @if (User.IsInRole("Nhân viên") || User.IsInRole("Admin"))
+                        {
+                            <a asp-area="" asp-controller="Manage" asp-action="MonthlyTicket"><i class="fas fa-calendar-alt"></i> Quản lý Vé tháng</a>
+                            <a asp-area="" asp-controller="Manage" asp-action="Search"><i class="fas fa-search"></i> Tra cứu xe</a>
+                        }
+                        @if (User.IsInRole("Quản lý") || User.IsInRole("Nhân viên") || User.IsInRole("Admin"))
+                        {
+                            <a asp-area="" asp-controller="Manage" asp-action="Parking"><i class="fas fa-map-marker-alt"></i> Quản lý vị trí đỗ xe</a>
+                        }
+                    </div>
+                </div>
+                @if (User.IsInRole("Quản lý") || User.IsInRole("Admin"))
+                {
+                    <div class="menu-group">
+                        <div class="group-header">
+                            <span><i class="fas fa-tags"></i> Danh mục</span>
+                            <i class="fas fa-chevron-down arrow"></i>
+                        </div>
+                        <div class="sub-menu">
+                            <a asp-area="" asp-controller="Category" asp-action="Category"><i class="fas fa-cog"></i>Loại xe và giá giữ xe</a>
+                        </div>
+                    </div>
+                }
+                <div class="sidebar-footer">
+                    <hr style="border-color: rgba(255,255,255,0.1); margin: 20px 0;">
+                    <div class="user-info" style="display: flex; align-items: center; gap: 12px; padding: 10px 15px;">
+                        <div class="user-avatar" style="width: 35px; height: 35px; background: #0d6efd; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                            U
+                        </div>
+                        <div class="user-details" style="flex: 1;">
+                            <div style="font-size: 14px; font-weight: 600; color:white">@User.Identity.Name</div>
+                            <div style="font-size: 12px; color: #8a94a6;">@User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value</div>
+                        </div>
+                        <a asp-controller="Login" asp-action="Logout" title="Đăng xuất" style="color: #ff4d4d; font-size: 18px;">
+                            <i class="fas fa-sign-out-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+
+        <div class="main-layout-container" style="flex: 1; min-width: 0; display: flex; flex-direction: column; overflow: hidden;">
+            <main role="main" class="pb-3">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/dashboard.js" asp-append-version="true"></script>
+    <script src="~/js/TaoVe.js"></script>
+    <script src="~/js/GiaHanVe.js"></script>
+    <script src="~/js/XoaVe.js"></script>
+    <script src="~/js/xemVeGui.js"></script>
+    <script src="~/js/XemVe.js"></script>
+    <script src="~/js/traCuuVe.js"></script>
+    <script src="~/js/exportExcel.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+@* <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - DemoCNPM</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/DemoCNPM.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">DemoCNPM</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2026 - DemoCNPM - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html> *@

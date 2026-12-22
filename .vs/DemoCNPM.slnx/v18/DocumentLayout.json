@@ -1,0 +1,755 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\doanhthuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\doanhthuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\giaodichdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\giaodichdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\zoneviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\zoneviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\vitrido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\vitrido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\vethang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\vethang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\veguixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\veguixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\revviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\revviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\loaixeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\loaixeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\data\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\data\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\manage\\parking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\manage\\parking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\manage\\infor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\manage\\infor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\wwwroot\\css\\parking.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\wwwroot\\css\\parking.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\manage\\rev.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\manage\\rev.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\manage\\_zonepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\manage\\_zonepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\manage\\_danhsachxepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\manage\\_danhsachxepartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\manage\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\manage\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\controllers\\vethangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\controllers\\vethangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421173214_InitDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DemoCNPM\\Migrations\\20260421173214_InitDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421171749_InitDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DemoCNPM\\Migrations\\20260421171749_InitDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421171302_InitDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DemoCNPM\\Migrations\\20260421171302_InitDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\loaixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\loaixe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\models\\hoadonvethang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\models\\hoadonvethang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\category\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\category\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\hubs\\dashboardhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\hubs\\dashboardhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\category\\pricesettings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\category\\pricesettings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|c:\\users\\fpt\\source\\repos\\democnpm (1)\\democnpm\\migrations\\20260422041601_updatedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8347699-1505-3B8D-8443-0C898D57ADBB}|DemoCNPM\\DemoCNPM.csproj|solutionrelative:democnpm\\migrations\\20260422041601_updatedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwGwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T02:05:36.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DemoCNPM\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T02:45:31.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DoanhThuViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\DoanhThuViewModel.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\DoanhThuViewModel.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\DoanhThuViewModel.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\DoanhThuViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:49:49.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GiaoDichDetail.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\GiaoDichDetail.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\GiaoDichDetail.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\GiaoDichDetail.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\GiaoDichDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:30:45.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\UserViewModel.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\UserViewModel.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:57:23.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ZoneViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\ZoneViewModel.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\ZoneViewModel.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\ZoneViewModel.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\ZoneViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T16:57:45.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ViTriDo.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\ViTriDo.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\ViTriDo.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\ViTriDo.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\ViTriDo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:51:19.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VeThang.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\VeThang.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\VeThang.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\VeThang.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\VeThang.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:13:47.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VeGuiXe.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\VeGuiXe.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\VeGuiXe.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\VeGuiXe.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\VeGuiXe.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wB0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:13:04.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaiKhoan.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\TaiKhoan.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\TaiKhoan.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\TaiKhoan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:58:04.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RevViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\RevViewModel.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\RevViewModel.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\RevViewModel.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\RevViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:21:41.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:43:09.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\NhanVien.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\NhanVien.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:57:29.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoaiXeEnum.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\LoaiXeEnum.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\LoaiXeEnum.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\LoaiXeEnum.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\LoaiXeEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T04:08:19.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\appsettings.json",
+              "RelativeDocumentMoniker": "DemoCNPM\\appsettings.json",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\appsettings.json",
+              "RelativeToolTip": "DemoCNPM\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-01T06:55:28.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Program.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Program.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Program.cs",
+              "RelativeToolTip": "DemoCNPM\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T15:41:38.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Data\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Data\\MyDbContext.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Data\\MyDbContext.cs",
+              "RelativeToolTip": "DemoCNPM\\Data\\MyDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwDEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:22:24.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260422041601_UpdateDB.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260422041601_UpdateDB.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Migrations\\20260422041601_UpdateDB.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260422041601_UpdateDB.cs",
+              "RelativeToolTip": "DemoCNPM\\Migrations\\20260422041601_UpdateDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T04:16:01.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "parking.css",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\wwwroot\\css\\parking.css",
+              "RelativeDocumentMoniker": "DemoCNPM\\wwwroot\\css\\parking.css",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\wwwroot\\css\\parking.css",
+              "RelativeToolTip": "DemoCNPM\\wwwroot\\css\\parking.css",
+              "ViewState": "AgIAAHQBAAAAAAAAAAAowJUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-22T02:53:51.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "DemoCNPM\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAhwAUBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T14:53:56.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Parking.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Parking.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Manage\\Parking.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Parking.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Manage\\Parking.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAYwKIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T18:00:16.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Infor.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Infor.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Manage\\Infor.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Infor.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Manage\\Infor.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T18:00:35.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ManageController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\ManageController.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Controllers\\ManageController.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\ManageController.cs",
+              "RelativeToolTip": "DemoCNPM\\Controllers\\ManageController.cs",
+              "ViewState": "AgIAABYGAAAAAAAAAAAAAC8GAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:27:18.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_DanhSachXePartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\_DanhSachXePartial.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Manage\\_DanhSachXePartial.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\_DanhSachXePartial.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Manage\\_DanhSachXePartial.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAIAwwCcAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T17:56:21.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ZonePartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\_ZonePartial.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Manage\\_ZonePartial.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\_ZonePartial.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Manage\\_ZonePartial.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T17:56:34.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Rev.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Rev.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Manage\\Rev.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Rev.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Manage\\Rev.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T02:53:24.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Search.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Manage\\Search.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Manage\\Search.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Manage\\Search.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAEEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T17:55:36.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VeThangController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\VeThangController.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Controllers\\VeThangController.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\VeThangController.cs",
+              "RelativeToolTip": "DemoCNPM\\Controllers\\VeThangController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:51:06.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "DemoCNPM\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:50:27.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "DemoCNPM\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAkwOsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:49:09.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "DemoCNPM\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAAAKMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:32:25.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260421173214_InitDB.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421173214_InitDB.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Migrations\\20260421173214_InitDB.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421173214_InitDB.cs",
+              "RelativeToolTip": "DemoCNPM\\Migrations\\20260421173214_InitDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:32:14.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260421171749_InitDB.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421171749_InitDB.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Migrations\\20260421171749_InitDB.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421171749_InitDB.cs",
+              "RelativeToolTip": "DemoCNPM\\Migrations\\20260421171749_InitDB.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:17:49.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260421171302_InitDB.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421171302_InitDB.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Migrations\\20260421171302_InitDB.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Migrations\\20260421171302_InitDB.cs",
+              "RelativeToolTip": "DemoCNPM\\Migrations\\20260421171302_InitDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:13:02.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DemoCNPM\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\appsettings.Development.json",
+              "RelativeToolTip": "DemoCNPM\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-01T07:47:38.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T02:36:28.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HoaDonVeThang.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\HoaDonVeThang.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\HoaDonVeThang.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\HoaDonVeThang.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\HoaDonVeThang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:14:20.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoaiXe.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\LoaiXe.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Models\\LoaiXe.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Models\\LoaiXe.cs",
+              "RelativeToolTip": "DemoCNPM\\Models\\LoaiXe.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T06:49:34.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Category.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Category.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Category\\Category.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Category.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Category\\Category.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAsAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T08:49:23.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DashboardHub.cs",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Hubs\\DashboardHub.cs",
+              "RelativeDocumentMoniker": "DemoCNPM\\Hubs\\DashboardHub.cs",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Hubs\\DashboardHub.cs",
+              "RelativeToolTip": "DemoCNPM\\Hubs\\DashboardHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:17:46.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-01T08:43:42.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwDUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-01T15:30:13.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-01T15:36:16.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T08:18:05.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "PriceSettings.cshtml",
+              "DocumentMoniker": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\PriceSettings.cshtml",
+              "RelativeDocumentMoniker": "DemoCNPM\\Views\\Category\\PriceSettings.cshtml",
+              "ToolTip": "C:\\Users\\FPT\\source\\repos\\DemoCNPM (1)\\DemoCNPM\\Views\\Category\\PriceSettings.cshtml",
+              "RelativeToolTip": "DemoCNPM\\Views\\Category\\PriceSettings.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T08:49:05.864Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+﻿@model List<VeGuiXe>
+@if (Model == null || !Model.Any())
+{
+    <div class="empty-state">
+        <i class="fas fa-car-side" style="font-size: 48px; color: #e2e8f0; margin-bottom: 15px;"></i>
+        <p>Hiện tại chưa có xe nào trong bãi</p>
+    </div>
+}
+else
+{
+    <div id="card-list-wrapper" class="card-list-container">
+        @foreach (var item in Model)
+        {
+            var statusType = (item.GioRa == null) ? "sending" : "exited";
+
+            <div class="vehicle-card" data-status="@statusType">
+                <div class="card-main-info">
+                    <div class="vehicle-plate">
+                        <strong>@item.BienSoVao</strong>
+
+                        @if (item.LaVeThang)
+                        {
+                            <span class="badge-type month-ticket">VÉ THÁNG</span>
+                        }
+                        else
+                        {
+                            <span class="badge-type daily-ticket">VÉ LƯỢT</span>
+                        }
+
+                        @if (item.GioRa == null)
+                        {
+                            <span class="status-tag status-in">Đang gửi</span>
+                        }
+                        else
+                        {
+                            <span class="status-tag status-out">Đã ra xe</span>
+                        }
+
+                        <div class="vehicle-location">
+                            <i class="fas fa-map-marker-alt"></i> @(item.ViTriDo?.TenKhu ?? "Chưa rõ")
+                        </div>
+                    </div> @* Đóng vehicle-plate *@
+
+                    <div class="card-detail-info">
+                        <div class="info-item">
+                            <i class="far fa-clock"></i>
+                            <span>Vào: @item.GioVao.ToString("HH:mm dd/MM/yyyy")</span>
+                        </div>
+                        @if (item.GioRa != null)
+                        {
+                            <div class="info-item">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <span>Ra: @item.GioRa?.ToString("HH:mm dd/MM/yyyy")</span>
+                            </div>
+                        }
+                        <div class="ticket-id">
+                            #V-@item.MaLuotGui.ToString("D5")
+                        </div>
+                    </div> @* Đóng card-detail-info *@
+                </div> @* Đóng card-main-info *@
+
+                @if (item.GioRa == null)
+                {
+                    <div class="card-actions" style="display: flex; gap: 8px;">
+                        <button class="btn-pay" onclick="viewOldTicket(@item.MaLuotGui)">
+                            <i class="fas fa-eye"></i> Xem vé
+                        </button>
+
+                        <button class="btn-pay" onclick="handleThanhToan(@item.MaLuotGui)">
+                            <i class="fas fa-money-bill-wave"></i> Thanh toán
+                        </button>
+                    </div>
+                }
+            </div> @* Đóng vehicle-card *@
+        }
+        <div style="height: 20px; width: 100%;"></div>
+    </div> @* Đóng card-list-wrapper *@
+}

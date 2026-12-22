@@ -1,0 +1,52 @@
+﻿@model DemoCNPM.Models.LoaiXe
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/create.css" asp-append-version="true" />
+}
+
+<div class="form-container">
+    <div class="form-card" style="border-top: 5px solid #e74a3b;">
+        <div class="form-header">
+            <div class="header-text">
+                <h3 style="color: #e74a3b;">XÁC NHẬN XÓA LOẠI XE</h3>
+                <p>Hành động này không thể hoàn tác. Bạn có chắc chắn muốn xóa?</p>
+            </div>
+        </div>
+
+        <div class="delete-info-box" style="background: #fff3f2; padding: 25px; border-radius: 12px; border: 1px dashed #e74a3b;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 15px; border-bottom: 1px solid rgba(231, 74, 59, 0.1); padding-bottom: 10px;">
+                <span style="font-weight: bold; color: #555;">Mã loại xe:</span>
+                <span style="color: #e74a3b; font-weight: 800;">#@Model.MaLoaiXe</span>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-bottom: 15px; border-bottom: 1px solid rgba(231, 74, 59, 0.1); padding-bottom: 10px;">
+                <span style="font-weight: bold; color: #555;">Tên loại xe:</span>
+                <span style="font-weight: 600;">@Model.TenLoai</span>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                <span style="font-weight: bold; color: #555;">Đơn giá lượt:</span>
+                <span style="color: #4e73df; font-weight: 700;">@Model.GiaLuot.ToString("N0") VNĐ</span>
+            </div>
+
+            <div style="display: flex; justify-content: space-between;">
+                <span style="font-weight: bold; color: #555;">Đơn giá tháng:</span>
+                <span style="color: #1cc88a; font-weight: 700;">@Model.GiaThang.ToString("N0") VNĐ</span>
+            </div>
+        </div>
+
+        <form asp-action="DeleteConfirmed" asp-controller="Category" method="post">
+            <input type="hidden" asp-for="MaLoaiXe" />
+
+            <div class="form-footer" style="justify-content: center; gap: 20px;">
+                <a asp-action="Category" asp-controller="Category" class="btn-cancel"
+                   style="width: 150px; text-align: center; text-decoration: none; line-height: 40px; display: inline-block;">
+                    Hủy bỏ
+                </a>
+                <button type="submit" class="btn-submit" style="background: #e74a3b; width: 200px;">
+                    <i class="fas fa-check"></i> Đồng ý xóa ngay
+                </button>
+            </div>
+        </form>
+    </div>
+</div>

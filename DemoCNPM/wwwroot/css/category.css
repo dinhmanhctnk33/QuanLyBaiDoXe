@@ -1,0 +1,209 @@
+﻿:root {
+    --primary-color: #4e73df;
+    --success-color: #1cc88a;
+    --danger-color: #e74a3b;
+    --dark-bg: #f8f9fc;
+    --text-main: #3a3b45;
+}
+
+.category-dashboard {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header Styles */
+.cat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.title-block h3 {
+    margin: 0;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.title-block p {
+    margin: 5px 0 0;
+    color: #858796;
+    font-size: 0.9rem;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+    .search-box i {
+        position: absolute;
+        left: 12px;
+        color: #d1d3e2;
+    }
+
+    .search-box input {
+        padding: 8px 15px 8px 35px;
+        border: 1px solid #d1d3e2;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+        .search-box input:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.2rem rgba(78,115,223,0.25);
+        }
+
+.btn-add-new {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    .btn-add-new:hover {
+        background: #2e59d9;
+        color: white;
+        transform: translateY(-1px);
+    }
+
+/* Table Styles */
+.cat-table-container {
+    overflow-x: auto;
+}
+
+.cat-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+    .cat-table thead th {
+        background-color: #f8f9fc !important; /* Màu nền xám cực nhẹ, sang trọng */
+        color: #4e73df !important; /* Chữ màu xanh giống màu nút "Thêm" */
+        font-weight: 700;
+        text-transform: uppercase; /* Viết hoa cho chuyên nghiệp */
+        font-size: 0.85rem;
+        padding: 15px;
+        border-bottom: 2px solid #e3e6f0; /* Đường kẻ dưới thanh tiêu đề */
+        text-align: left;
+    }
+
+    .cat-table tbody td {
+        padding: 12px 15px;
+        border-bottom: 1px solid #e3e6f0;
+        vertical-align: middle;
+    }
+
+    .cat-table tbody tr:hover {
+        background-color: #f8f9fc;
+    }
+
+.code-tag {
+    background: #eaecf4;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: #4e73df;
+}
+
+.price-text {
+    font-weight: 600;
+    color: #2e59d9;
+}
+
+/* Action Buttons */
+.action-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-edit, .btn-delete {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn-edit {
+    background: #f6c23e;
+    color: white;
+}
+
+    .btn-edit:hover {
+        background: #dfa500;
+        color: white;
+    }
+
+.btn-delete {
+    background: var(--danger-color);
+    color: white;
+}
+
+    .btn-delete:hover {
+        background: #be2617;
+        color: white;
+    }
+
+/* Footer & Pagination */
+.cat-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #e3e6f0;
+}
+
+.showing-info {
+    color: #858796;
+    font-size: 0.9rem;
+}
+
+.pagination {
+    display: flex;
+    gap: 5px;
+}
+
+    .pagination button {
+        border: 1px solid #d1d3e2;
+        background: white;
+        padding: 5px 12px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .pagination .page-num.active {
+        background: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+    }
+
+    .pagination button:disabled {
+        cursor: not-allowed;
+        opacity: 0.5;
+    }

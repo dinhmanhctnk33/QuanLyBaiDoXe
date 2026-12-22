@@ -1,0 +1,76 @@
+﻿@{
+    ViewData["Title"] = "Danh mục loại xe";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/category.css" />
+}
+@model IEnumerable<DemoCNPM.Models.LoaiXe>
+
+<div class="category-dashboard">
+    <div class="cat-header">
+        <div class="title-block">
+            <h3><i class="fas fa-car-side"></i> DANH MỤC LOẠI XE VÀ GIÁ GIỮ XE</h3>
+            <p>Quản lý định nghĩa và đơn giá cho từng nhóm xe</p>
+        </div>
+
+        <div class="header-actions">
+            <form asp-action="Category" method="get" class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" name="searchString" placeholder="Tìm tên loại xe...">
+            </form>
+            <a asp-action="Create" class="btn-add-new">
+                <i class="fas fa-plus"></i> Thêm loại xe
+            </a>
+        </div>
+    </div>
+
+    <div class="cat-table-container">
+        <table class="cat-table">
+            <thead>
+                <tr>
+                    <th style="width: 80px">STT</th>
+                    <th style="width: 150px">Mã Loại</th>
+                    <th>Tên Loại Xe</th>
+                    <th style="width: 150px">Đơn giá lượt</th>
+                    <th style="width: 150px">Đơn giá tháng</th>
+                    <th style="width: 120px" class="text-center">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{
+                    int stt = 1;
+                }
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@(stt++)</td>
+                        <td><span class="code-tag">@item.MaLoaiXe</span></td>
+                        <td><strong>@item.TenLoai</strong></td>
+                        <td class="price-text">@item.GiaLuot.ToString("N0")đ</td>
+                        <td class="price-text">@item.GiaThang.ToString("N0")đ</td>
+                        <td class="text-center">
+                            <div class="action-group">
+                                <a asp-action="Edit" asp-route-id="@item.MaLoaiXe" class="btn-edit" title="Sửa">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.MaLoaiXe" class="btn-delete" title="Xóa"
+                                   onclick="return confirm('Bạn có chắc chắn muốn xóa loại xe này?')">
+                                    <i class="fas fa-trash-alt"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="cat-footer">
+        <div class="showing-info">Hiển thị @Model.Count() loại xe</div>
+        <div class="pagination">
+            <button disabled><i class="fas fa-chevron-left"></i></button>
+            <button class="page-num active">1</button>
+            <button><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+</div>

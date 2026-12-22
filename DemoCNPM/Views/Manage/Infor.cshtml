@@ -1,0 +1,432 @@
+﻿@{
+    ViewData["Title"] = "Nhập thông tin xe";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/Infor.css" />
+}
+@{
+    // Ép kiểu dữ liệu từ ViewBag sang List để View có thể đọc được
+    var dsKhu = ViewBag.KhuVuc as List<DemoCNPM.Models.ViTriDo>;
+}
+<div class="main-layout">
+    <div class="content-container">
+
+        <div class="left-column">
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-circle-blue">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <span>Nhập thông tin xe vào</span>
+                </div>
+
+                <form id="formTaoVe" onsubmit="handleTaoVe(); return false;" class="custom-form">
+                    <div class="form-group">
+                        <label>Biển số xe <span class="required">*</span></label>
+                        <input type="text" name="BienSoVao" id="txtBienSo" placeholder="VD: 51A-12345" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Loại xe <span class="required">*</span></label>
+                        <select name="MaLoaiXe">
+                            <option value="" disabled selected>VD: Ô tô, xe máy...</option>
+                            @foreach (var item in ViewBag.LoaiXe)
+                            {
+                                <option value="@item.MaLoaiXe">@item.TenLoai</option>
+                            }
+                        </select>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label class="form-label">Khu vực đỗ xe</label>
+                        <select name="MaKhu" class="form-select" required>
+                            <option value="" disabled selected>VD: Khu A, Khu B...</option>
+
+                            @if (dsKhu != null && dsKhu.Any())
+                            {
+                                foreach (var item in dsKhu)
+                                {
+                                    // Truyền MaKhu vào value và hiển thị TenKhu cho người dùng
+                                    <option value="@item.MaKhu">@item.TenKhu</option>
+                                }
+                            }
+                            else
+                            {
+                                <option disabled>Chưa có dữ liệu khu vực</option>
+                            }
+                        </select>
+                    </div>
+
+                    <div class="form-group-inline">
+                        <label class="checkbox-container" for="chkVeThang">
+                            <input type="checkbox" id="chkVeThang" name="LaVeThang" value="true" class="form-check-input">
+                            <input type="hidden" name="LaVeThang" value="false">
+                            Vé tháng
+                        </label>
+                    </div>
+
+                    <div class="info-alert">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Thời gian ra sẽ được tự động lưu khi bấm Thanh toán trong danh sách xe.</span>
+                    </div>
+
+                    <button type="button" id="btnTaoVe" class="btn-submit" onclick="handleTaoVe()">
+                        <i class="fas fa-ticket-alt"></i> Tạo vé điện tử (Enter)
+                    </button>
+                </form>
+                <div id="thongBao" style="color:red; margin-top: 10px; font-size: 13px;"></div>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="card">
+                <div class="card-header" style="justify-content: space-between;">
+                    <div style="display:flex; align-items:center; gap:10px">
+                        <div class="icon-circle-blue">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <span>Danh sách xe</span>
+                    </div>
+                    <div class="status-badge">
+                        <span class="badge-blue" id="badge-sending">@ViewBag.DangGui đang gửi</span>
+                        <span class="badge-gray" id="badge-total">@ViewBag.TongSo tổng</span>
+                    </div>
+
+                </div>
+
+                <div class="search-box-container">
+                    <i class="fas fa-search search-icon"></i> <input type="text" id="txtSearch" placeholder="Tìm theo biển số, vị trí, mã vé...">
+                </div>
+
+                <div class="tab-container">
+                    <button class="tab-btn active" id="tab-all">Tất cả (@ViewBag.TongSo)</button>
+                    <button class="tab-btn" id="tab-sending">Đang gửi (@ViewBag.DangGui)</button>
+                    <button class="tab-btn" id="tab-exit">Đã ra (@ViewBag.DaRa)</button>
+                </div>
+
+                <div id="vung-danh-sach" class="card-list-container">
+                    <partial name="_DanhSachXePartial" model="Model" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@* <div class="main-wrapper">
+    <!-- TOPBAR -->
+    <header class="topbar-custom">
+        <div class="topbar-left">Nhập thông tin xe</div>
+        <div class="topbar-right">
+            <i class="far fa-bell notification-icon"></i>
+            <div class="time-box">
+                <div class="time-now">15:19:45</div>
+                <div class="date-now">Th 7, 28/03/2026</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-scroll">
+        <!-- KHỐI 1: NHẬP THÔNG TIN XE -->
+        <div class="glass-card mb-4">
+            <div class="card-title-custom">
+                <div class="icon-plus-circle">+</div>
+                <h2>Nhập thông tin xe vào</h2>
+            </div>
+
+            <div class="form-container">
+                <div class="input-row">
+                    <label>Biển số xe <span>*</span></label>
+                    <input type="text" class="input-field" placeholder="VD: 51A-12345">
+                </div>
+
+                <div class="input-row">
+                    <label><i class="fas fa-map-marker-alt"></i> Vị trí đỗ xe</label>
+                    <input type="text" class="input-field" placeholder="VD: A1, B2, Tầng 1...">
+                </div>
+
+                <div class="input-row">
+                    <label><i class="far fa-clock"></i> Thời gian vào <span>*</span></label>
+                    <input type="text" class="input-field" value="03/28/2026 03:19 PM">
+                </div>
+
+                <div class="info-banner">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Thời gian ra sẽ được tự động lưu khi bấm <strong>Thanh toán</strong> trong danh sách xe.</span>
+                </div>
+
+                <button class="btn-submit-main">
+                    <i class="fas fa-ticket-alt"></i> Tạo vé điện tử (Enter)
+                </button>
+            </div>
+        </div>
+
+        <!-- KHỐI 2: DANH SÁCH XE -->
+        <div class="glass-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="card-title-custom">
+                    <i class="fas fa-car car-icon-main"></i>
+                    <h2>Danh sách xe</h2>
+                </div>
+                <div class="badge-group">
+                    <span class="badge-custom green">0 đang gửi</span>
+                    <span class="badge-custom gray">5 tổng</span>
+                </div>
+            </div>
+
+            <div class="search-wrapper mb-3">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="Tìm theo biển số, vị trí, mã vé...">
+            </div>
+
+            <div class="filter-buttons mb-4">
+                <button class="btn-filter active">Tất cả (5)</button>
+                <button class="btn-filter">Đang gửi (0)</button>
+                <button class="btn-filter">Đã ra (5)</button>
+            </div>
+
+            <div class="vehicle-item-custom">
+                <div class="status-dot"></div>
+                <div class="v-details">
+                    <div class="v-header">
+                        <span class="v-plate">22A 66699</span>
+                        <span class="v-tag">Đã ra xe</span>
+                        <span class="v-loc"><i class="fas fa-map-marker-alt"></i> B2</span>
+                    </div>
+                    <div class="v-time-info">Vào: 17:11 26/03/2026 - Ra: 17:12 26/03/2026</div>
+                    <div class="v-code">#VE202603263301</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> *@
+@* <div class="main-wrapper">
+    <!-- TOPBAR BO CONG -->
+    <header class="topbar-container">
+        <div class="topbar-left">
+            <h1 class="page-title">Nhập thông tin xe</h1>
+        </div>
+        <div class="topbar-right">
+            <div class="notification-wrapper">
+                <i class="far fa-bell"></i>
+                <span class="dot"></span>
+            </div>
+            <div class="time-display">
+                <div class="current-time" id="clock">15:19:45</div>
+                <div class="current-date">Th 7, 28/03/2026</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH (VÙNG CUỘN) -->
+    <div class="content-scroll">
+        <div class="row g-4">
+            <!-- CỘT TRÁI: FORM NHẬP -->
+            <div class="col-lg-4">
+                <div class="entry-card">
+                    <div class="card-header-custom">
+                        <div class="icon-circle blue-light">
+                            <i class="fas fa-plus icon-blue"></i>
+                        </div>
+                        <h2>Nhập thông tin xe vào</h2>
+                    </div>
+
+                    <form class="mt-4">
+                        <div class="form-group mb-4">
+                            <label class="custom-label">Biển số xe <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control custom-input" placeholder="VD: 51A-12345">
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="custom-label"><i class="fas fa-map-marker-alt"></i> Vị trí đỗ xe</label>
+                            <input type="text" class="form-control custom-input" placeholder="VD: A1, B2, Tầng 1...">
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="custom-label"><i class="far fa-clock"></i> Thời gian vào <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control custom-input" value="03/28/2026 03:19 PM">
+                        </div>
+
+                        <div class="alert-info-custom mb-4">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Thời gian ra sẽ được tự động lưu khi bấm <strong>Thanh toán</strong> trong danh sách xe.</p>
+                        </div>
+
+                        <button type="submit" class="btn-create-ticket">
+                            <i class="fas fa-ticket-alt"></i> Tạo vé điện tử (Enter)
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- CỘT PHẢI: DANH SÁCH -->
+            <div class="col-lg-8">
+                <div class="list-card">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div class="card-header-custom">
+                            <div class="icon-circle blue-light">
+                                <i class="fas fa-car icon-blue"></i>
+                            </div>
+                            <h2>Danh sách xe</h2>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <span class="badge-status-top green">0 đang gửi</span>
+                            <span class="badge-status-top gray">5 tổng</span>
+                        </div>
+                    </div>
+
+                    <div class="search-box mb-3">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Tìm theo biển số, vị trí, mã vé...">
+                    </div>
+
+                    <div class="filter-tabs mb-4">
+                        <button class="tab-item active">Tất cả (5)</button>
+                        <button class="tab-item">Đang gửi (0)</button>
+                        <button class="tab-item">Đã ra (5)</button>
+                    </div>
+
+                    <div class="vehicle-list">
+                        <!-- Item 1 -->
+                        <div class="vehicle-item">
+                            <div class="v-status-dot out"></div>
+                            <div class="v-info">
+                                <div class="d-flex align-items-center gap-3">
+                                    <span class="v-plate">22A 66699</span>
+                                    <span class="badge-item-status">Đã ra xe</span>
+                                    <span class="v-pos"><i class="fas fa-map-marker-alt"></i> B2</span>
+                                </div>
+                                <div class="v-time">Vào: 17:11 26/03/2026 - Ra: 17:12 26/03/2026</div>
+                                <div class="v-id">#VE202603263301</div>
+                            </div>
+                        </div>
+                        <!-- Thêm các item khác ở đây -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> *@
+@* 
+
+    <header class="topbar-container">
+    <div class="topbar-left">
+        <h1 class="page-title">Nhập thông tin xe</h1>
+    </div>
+    <div class="topbar-right">
+        <div class="notification-wrapper">
+            <i class="far fa-bell"></i>
+        </div>
+        <div class="time-display">
+            <div class="current-time">15:19:45</div>
+            <div class="current-date">Th 7, 28/03/2026</div>
+        </div>
+    </div>
+</header>
+<div class="content-container">
+    <!-- CỘT TRÁI: FORM NHẬP -->
+    <div class="card left-column">
+        <div class="card-header">
+            <div class="icon-circle-blue">
+                <i class="fas fa-plus"></i>
+            </div>
+            <span>Nhập thông tin xe vào</span>
+        </div>
+
+        <form class="entry-form">
+            <div class="form-group">
+                <label>Biển số xe <span class="required">*</span></label>
+                <input type="text" placeholder="VD: 51A-12345">
+            </div>
+
+            <div class="form-group">
+                <label><i class="fas fa-map-marker-alt"></i> Vị trí đỗ xe</label>
+                <input type="text" placeholder="VD: A1, B2, Tầng 1...">
+            </div>
+
+            <div class="form-group">
+                <label><i class="far fa-clock"></i> Thời gian vào <span class="required">*</span></label>
+                <input type="datetime-local" value="2026-03-27T08:17">
+            </div>
+
+            <div class="alert-blue">
+                <i class="far fa-keyboard"></i>
+                <span>Thời gian ra sẽ được tự động lưu khi bấm <strong>Thanh toán</strong> trong danh sách xe.</span>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                <i class="fas fa-ticket-alt"></i> Tạo vé điện tử (Enter)
+            </button>
+        </form>
+    </div>
+
+    <!-- CỘT PHẢI: DANH SÁCH -->
+    <div class="card right-column">
+        <div class="card-header-flex">
+            <div class="header-left">
+                <div class="icon-circle-blue-light">
+                    <i class="fas fa-car-side"></i>
+                </div>
+                <span>Danh sách xe</span>
+            </div>
+            <div class="header-badges">
+                <span class="badge badge-green">0 đang gửi</span>
+                <span class="badge badge-gray">5 tổng</span>
+            </div>
+        </div>
+
+        <div class="search-wrapper">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Tìm theo biển số, vị trí, mã vé...">
+        </div>
+
+        <div class="tabs">
+            <button class="tab active">Tất cả (5)</button>
+            <button class="tab">Đang gửi (0)</button>
+            <button class="tab">Đã ra (5)</button>
+        </div>
+
+        <div class="ticket-list">
+            <!-- Item mẫu -->
+            <div class="ticket-item">
+                <div class="ticket-top">
+                    <span class="plate-number">22A 66699</span>
+                    <span class="status-tag">Đã ra xe</span>
+                    <span class="position-tag"><i class="fas fa-map-marker-alt"></i> B2</span>
+                </div>
+                <div class="ticket-bottom">
+                    <div class="dot-indicator"></div>
+                    <div class="ticket-details">
+                        <p>Vào: 17:11 26/03/2026 · Ra: 17:12 26/03/2026</p>
+                        <p class="ticket-id">#VE202603263301</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lặp lại các item khác... -->
+            <div class="ticket-item">
+                <div class="ticket-top">
+                    <span class="plate-number">51A-77490</span>
+                    <span class="status-tag">Đã ra xe</span>
+                    <span class="position-tag"><i class="fas fa-map-marker-alt"></i> A1</span>
+                </div>
+                <div class="ticket-bottom">
+                    <div class="dot-indicator"></div>
+                    <div class="ticket-details">
+                        <p>Vào: 12:46 26/03/2026 · Ra: 12:46 26/03/2026</p>
+                        <p class="ticket-id">#VE202603263212</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<script>
+    // Cập nhật giờ thời gian thực
+    function updateClock() {
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString('vi-VN', { hour12: false });
+        document.getElementById('currentTime').innerText = timeStr;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+</script> *@

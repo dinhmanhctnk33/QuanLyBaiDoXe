@@ -1,0 +1,65 @@
+﻿@{
+    ViewData["Title"] = "Báo cáo";
+}
+@section Styles{
+       <link rel="stylesheet" href="~/css/report.css" asp-append-version="true" />
+}
+@model DemoCNPM.Models.RevViewModel
+<div class="container-fluid shadow p-4 mb-5 bg-white rounded">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-primary fw-bold"><i class="fas fa-chart-line"></i> BÁO CÁO DOANH THU</h2>
+        <button type="button" onclick="exportExcel()" class="btn-export-now">
+            <i class="fas fa-file-download"></i> XUẤT EXCEL NGAY
+        </button>
+    </div>
+
+    <div class="row mb-4 bg-light p-3 rounded">
+        <div class="col-md-4">
+            <label class="form-label fw-bold">Từ ngày</label>
+            <input type="date" id="startDate" class="form-control">
+        </div>
+        <div class="col-md-4">
+            <label class="form-label fw-bold">Đến ngày</label>
+            <input type="date" id="endDate" class="form-control">
+        </div>
+        <div class="col-md-4 d-flex align-items-end">
+            <button class="btn btn-secondary w-100" onclick="location.reload()">LÀM MỚI</button>
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover border">
+            <thead class="table-dark">
+                <tr>
+                    <th>Mã GD</th>
+                    <th>Thời Gian</th>
+                    <th>Biển Số</th>
+                    <th>Loại Hình</th>
+                    <th class="text-end">Số Tiền</th>
+                </tr>
+            </thead>
+            <tbody>
+                @* @foreach (var item in Model?.DanhSachGiaoDich)
+                {
+                    <tr>
+                        <td>@item.MaGD</td>
+                        <td>@item.ThoiGian.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td><span class="badge bg-info">@item.BienSo</span></td>
+                        <td>@item.LoaiVe</td>
+                        <td class="text-end fw-bold text-success">@item.SoTien.ToString("N0") VNĐ</td>
+                    </tr>
+                } *@
+                @foreach (var item in Model?.DanhSachGiaoDich ?? new List<GiaoDichDetail>())
+                {
+                    <tr>
+                        <td>@item.MaGD</td>
+                        <td>@item.ThoiGian.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td><span class="badge bg-info">@item.BienSo</span></td>
+                        <td>@item.LoaiVe</td>
+                        <td class="text-end fw-bold text-success">@item.SoTien.ToString("N0") VNĐ</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

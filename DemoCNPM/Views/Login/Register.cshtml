@@ -1,0 +1,155 @@
+﻿@model RegisterViewModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký - Hệ thống Quản lý Bãi xe</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="~/css/register.css" asp-append-version="true" />
+</head>
+<body>
+@* <div class="register-container">
+    <div class="register-card shadow">
+        <div class="text-center mb-4">
+            <div class="logo-box">
+                <i class="fas fa-parking"></i>
+            </div>
+            <h3 class="fw-bold mt-2">Tạo tài khoản mới</h3>
+            <p class="text-muted">Dành cho nhân viên bãi xe</p>
+        </div>
+
+        <form asp-action="Register" method="post">
+            <div class="mb-3">
+                <label class="form-label small fw-bold"><i class="fas fa-id-badge me-2"></i>Mã nhân viên</label>
+                <input asp-for="MaNhanVien" class="form-control" placeholder="Ví dụ: NV01" />
+                <span asp-validation-for="MaNhanVien" class="text-danger small"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label small fw-bold"><i class="fas fa-user me-2"></i>Họ và tên</label>
+                <input asp-for="HoTen" class="form-control" placeholder="Nguyễn Văn A" />
+            </div>
+
+            <div class="row mb-3">
+                <div class="col">
+                    <label class="form-label small fw-bold">SĐT</label>
+                    <input asp-for="SoDienThoai" class="form-control" placeholder="09xxx..." />
+                </div>
+                <div class="col">
+                    <label class="form-label small fw-bold">Chức vụ</label>
+                    <input asp-for="ChucVu" class="form-control" placeholder="Nhân viên" />
+                </div>
+            </div>
+
+            <hr />
+
+            <div class="mb-3">
+                <label class="form-label small fw-bold"><i class="fas fa-user-circle me-2"></i>Tên đăng nhập</label>
+                <input asp-for="TenTaiKhoan" class="form-control" placeholder="Ví dụ: nhanvien01" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label small fw-bold"><i class="fas fa-lock me-2"></i>Mật khẩu</label>
+                <input asp-for="MatKhau" type="password" class="form-control" placeholder="********" />
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label small fw-bold"><i class="fas fa-check-double me-2"></i>Xác nhận mật khẩu</label>
+                <input type="password" class="form-control" placeholder="********" />
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">ĐĂNG KÝ NGAY</button>
+
+            <div class="text-center mt-3 small">
+                Đã có tài khoản? <a href="/Login" class="text-decoration-none">Đăng nhập tại đây</a>
+            </div>
+        </form>
+    </div>
+</div> *@
+    <div class="register-horizontal-container">
+        <div class="register-card horizontal shadow">
+
+            <div class="card-side-brand text-center">
+                <div class="logo-box">
+                    <i class="fas fa-parking"></i>
+                </div>
+                <h3 class="fw-bold mt-3 text-white">Tạo tài khoản mới</h3>
+                <p class="text-white-50 small px-3">Hệ thống quản lý bãi xe chuyên nghiệp dành cho nhân viên</p>
+
+                <div class="mt-4 small text-white">
+                    <p class="mb-1 opacity-75">Đã có tài khoản?</p>
+                    <a href="/Login" class="text-white fw-bold text-decoration-none">
+                        <i class="fas fa-sign-in-alt me-1"></i> Đăng nhập ngay
+                    </a>
+                </div>
+            </div>
+
+            <div class="card-side-form">
+                <h5 class="fw-bold mb-4 text-dark">
+                    <i class="fas fa-edit me-2 text-primary"></i>Thông tin đăng ký
+                </h5>
+
+                <form asp-action="Register" method="post">
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-dark">Mã nhân viên</label>
+                            <input asp-for="MaNhanVien" class="form-control" placeholder="Ví dụ: NV01" required />
+                            <span asp-validation-for="MaNhanVien" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-dark">Họ và tên</label>
+                            <input asp-for="HoTen" class="form-control" placeholder="Nguyễn Văn A" required />
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-dark">Số điện thoại</label>
+                            <input asp-for="SoDienThoai" class="form-control" placeholder="09xxx..." />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-dark">Chức vụ</label>
+                            <input asp-for="ChucVu" class="form-control" placeholder="Nhân viên bãi xe" />
+                        </div>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold text-dark">Tên đăng nhập</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light border-end-0">
+                                <i class="fas fa-user-circle text-primary"></i>
+                            </span>
+                            <input asp-for="TenTaiKhoan" class="form-control border-start-0" placeholder="nhanvien01" required />
+                        </div>
+                        <span asp-validation-for="TenTaiKhoan" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-dark">Mật khẩu</label>
+                            <input asp-for="MatKhau" type="password" class="form-control" placeholder="********" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-dark">Xác nhận lại</label>
+                            <input asp-for="XacNhanMatKhau" type="password" class="form-control" placeholder="********" required />
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 py-3 fw-bold btn-register-main">
+                        ĐĂNG KÝ NGAY
+                    </button>
+                </form>
+                <div asp-validation-summary="All" class="text-danger"></div>
+            </div>
+        </div>
+    </div>
+</body>

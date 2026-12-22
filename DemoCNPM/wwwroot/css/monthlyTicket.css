@@ -1,0 +1,240 @@
+﻿/* --- Cấu trúc nền --- */
+/*.monthly-ticket-container {
+    background-color: #f8fafc;*/
+    /* Xóa bỏ min-height cố định hoặc đổi thành auto để nội dung đẩy trang dài ra */
+    /*min-height: auto;
+    padding-bottom: 50px;
+}*/
+/* --- Cấu trúc nền --- */
+.monthly-ticket-container {
+    background-color: #f8fafc;
+    /* Xóa min-height: 100vh để trang có thể kéo dài tự nhiên */
+    min-height: auto;
+    padding-bottom: 2rem;
+}
+
+/* --- Các thẻ Dashboard (Stats) --- */
+.stat-card {
+    transition: all 0.3s ease;
+    border-radius: 12px !important;
+}
+
+    .stat-card:hover {
+        transform: translateY(-5px);
+    }
+
+/* Màu viền cho các thẻ thống kê */
+.border-primary {
+    border-left-color: #003d82 !important;
+}
+/* Màu xanh đậm cho Tổng vé */
+.border-warning {
+    border-left-color: #f59e0b !important;
+}
+/* Màu vàng cho Sắp hết hạn */
+.border-danger {
+    border-left-color: #ef4444 !important;
+}
+/* Màu đỏ cho Đã hết hạn */
+
+/* Hiệu ứng cho thẻ */
+.stat-card {
+    transition: all 0.3s ease;
+    border-radius: 12px !important;
+    background-color: #ffffff;
+}
+
+    .stat-card:hover {
+        transform: translateY(-5px);
+    }
+.border-primary {
+    border-left-color: #003d82 !important;
+}
+
+.border-warning {
+    border-left-color: #f59e0b !important;
+}
+
+.border-danger {
+    border-left-color: #ef4444 !important;
+}
+
+/* --- Badge màu nhạt (Modern UI) --- */
+.badge {
+    font-weight: 600;
+    font-size: 0.75rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 8px;
+}
+
+.bg-success-light {
+    background-color: #dcfce7 !important;
+    color: #15803d !important;
+    border: 1px solid #bbf7d0;
+}
+
+.bg-warning-light {
+    background-color: #fef9c3 !important;
+    color: #854d0e !important;
+    border: 1px solid #fef08a;
+}
+
+.bg-danger-light {
+    background-color: #fee2e2 !important;
+    color: #b91c1c !important;
+    border: 1px solid #fecaca;
+}
+
+.bg-info-light {
+    background-color: #e0f2fe !important;
+    color: #0369a1 !important;
+    border: 1px solid #bae6fd;
+}
+
+/* --- Tùy chỉnh Table Row-Separated --- */
+.custom-table {
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Tạo khoảng cách giữa các dòng */
+    width: 100%;
+}
+
+    .custom-table thead th {
+        border: none;
+        padding-bottom: 15px;
+        color: #64748b;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+
+    .custom-table tbody tr {
+        background: white;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        transition: all 0.2s ease;
+    }
+
+        .custom-table tbody tr:hover {
+            transform: scale(1.005);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            z-index: 10;
+        }
+
+    .custom-table tbody td {
+        padding: 16px 12px;
+        border: none;
+    }
+
+        /* Bo góc cho từng dòng */
+        .custom-table tbody td:first-child {
+            border-top-left-radius: 12px;
+            border-bottom-left-radius: 12px;
+        }
+
+        .custom-table tbody td:last-child {
+            border-top-right-radius: 12px;
+            border-bottom-right-radius: 12px;
+        }
+
+/* --- Search & Input --- */
+.search-wrapper {
+    position: relative;
+}
+
+    .search-wrapper i {
+        position: absolute;
+        left: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #94a3b8;
+    }
+
+.custom-input {
+    background-color: #f9fafb !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding-left: 40px !important;
+}
+
+/* --- Nút thao tác (Actions) --- */
+.btn-action {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #64748b;
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+    .btn-action:hover {
+        background: #f1f5f9;
+        color: #0f172a;
+        border-color: #cbd5e1;
+    }
+.custom-input-modal {
+    background-color: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding: 10px 15px !important;
+    font-size: 14px;
+}
+
+    .custom-input-modal:focus {
+        border-color: #003d82 !important;
+        box-shadow: 0 0 0 3px rgba(0, 61, 130, 0.1) !important;
+    }
+
+.modal-content {
+    animation: modalSlideUp 0.3s ease-out;
+}
+
+@keyframes modalSlideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+/* --- Quan trọng: Fix thanh cuộn --- */
+/*.table-responsive {*/
+    /* Cho phép cuộn dọc khi dữ liệu vượt quá chiều cao cho phép */
+    /*overflow-y: auto;
+    overflow-x: hidden;*/
+    /* Tự động tính toán chiều cao còn lại của màn hình sau khi trừ đi Header và Stats */
+    /*max-height: 65vh;
+    padding: 10px;
+    background: #ffffff;
+    border-radius: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}*/
+
+    /* Tùy chỉnh thanh cuộn Modern cho Chrome/Edge/Safari */
+    /*.table-responsive::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .table-responsive::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .table-responsive::-webkit-scrollbar-thumb {
+        background-color: #cbd5e1;
+        border-radius: 10px;
+    }
+
+        .table-responsive::-webkit-scrollbar-thumb:hover {
+            background-color: #94a3b8;
+        }*/
+
+/* Tránh việc bóng đổ bị cắt ở dòng cuối cùng */
+/*.custom-table {
+    margin-bottom: 20px !important;
+}*/

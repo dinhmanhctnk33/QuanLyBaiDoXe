@@ -1,0 +1,113 @@
+﻿@{
+    ViewData["Title"] = "Quản lý giá vé";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/priceSettings.css" />
+}
+<div class="settings-page">
+    <!-- Header -->
+    <div class="header-container">
+        <div class="header-left">
+            <div class="icon-settings-orange"><i class="fas fa-sliders-h"></i></div>
+            <div class="header-titles">
+                <h1>Cài đặt giá giữ xe</h1>
+                <p>Quản lý bảng giá theo từng loại phương tiện</p>
+            </div>
+        </div>
+        <button class="btn-save-blue"><i class="fas fa-save"></i> Lưu tất cả</button>
+    </div>
+
+    <!-- Banner Info -->
+    <div class="info-banner-light">
+        <i class="fas fa-info-circle"></i>
+        <span>Nhấn biểu tượng <strong>chỉnh sửa</strong> trên từng hàng để thay đổi giá. Nhấn <strong>Lưu tất cả</strong> để áp dụng toàn bộ thay đổi cùng lúc.</span>
+    </div>
+
+    <!-- Khối Bảng Trắng -->
+    <div class="white-card-container mb-4">
+        <div class="table-header-row">
+            <div class="col-vehicle">LOẠI XE</div>
+            <div class="col-price">GIÁ LƯỢT / GIỜ</div>
+            <div class="col-price">GIÁ THEO NGÀY</div>
+            <div class="col-price">GIÁ THÁNG</div>
+            <div class="col-action">THAO TÁC</div>
+        </div>
+
+        <!-- Hàng xe đạp -->
+        <div class="table-body-row">
+            <div class="col-vehicle v-flex">
+                <div class="v-icon-box bg-green-light text-green"><i class="fas fa-bicycle"></i></div>
+                <div class="v-text">
+                    <span class="v-name">Xe đạp</span>
+                    <span class="v-sub">Xe đạp thông thường</span>
+                </div>
+            </div>
+            <div class="col-price price-bold">2.000 đ</div>
+            <div class="col-price price-bold">5.000 đ</div>
+            <div class="col-price price-bold">50.000 đ</div>
+            <div class="col-action"><i class="fas fa-pencil-alt icon-pencil"></i></div>
+        </div>
+
+        <!-- Hàng xe máy -->
+        <div class="table-body-row">
+            <div class="col-vehicle v-flex">
+                <div class="v-icon-box bg-purple-light text-purple"><i class="fas fa-bolt"></i></div>
+                <div class="v-text">
+                    <span class="v-name">Xe máy</span>
+                    <span class="v-sub">Xe máy, xe máy điện</span>
+                </div>
+            </div>
+            <div class="col-price price-bold">5.000 đ</div>
+            <div class="col-price price-bold">10.000 đ</div>
+            <div class="col-price price-bold">100.000 đ</div>
+            <div class="col-action"><i class="fas fa-pencil-alt icon-pencil"></i></div>
+        </div>
+
+        <!-- Hàng ô tô -->
+        <div class="table-body-row">
+            <div class="col-vehicle v-flex">
+                <div class="v-icon-box bg-blue-light text-blue"><i class="fas fa-car"></i></div>
+                <div class="v-text">
+                    <span class="v-name">Ô tô</span>
+                    <span class="v-sub">Ô tô các loại</span>
+                </div>
+            </div>
+            <div class="col-price price-bold">20.000 đ</div>
+            <div class="col-price price-bold">50.000 đ</div>
+            <div class="col-price price-bold">500.000 đ</div>
+            <div class="col-action"><i class="fas fa-pencil-alt icon-pencil"></i></div>
+        </div>
+    </div>
+
+    <!-- 4 Card nhỏ bên dưới -->
+    <div class="row-cards-container">
+        <!-- Xe đạp -->
+        <div class="mini-card card-green">
+            <div class="mini-title"><i class="fas fa-bicycle"></i> Xe đạp</div>
+            <div class="mini-row"><span>Giá lượt</span> <strong>2.000 đ</strong></div>
+            <div class="mini-row"><span>Giá ngày</span> <strong>5.000 đ</strong></div>
+            <div class="mini-row last"><span>Giá tháng</span> <strong>50.000 đ</strong></div>
+        </div>
+        <!-- Xe máy -->
+        <div class="mini-card card-purple">
+            <div class="mini-title"><i class="fas fa-bolt"></i> Xe máy</div>
+            <div class="mini-row"><span>Giá/giờ</span> <strong>5.000 đ</strong></div>
+            <div class="mini-row"><span>Giá ngày</span> <strong>10.000 đ</strong></div>
+            <div class="mini-row last"><span>Giá tháng</span> <strong>100.000 đ</strong></div>
+        </div>
+        <!-- Xe máy điện -->
+        <div class="mini-card card-purple">
+            <div class="mini-title"><i class="fas fa-bolt"></i> Xe máy điện</div>
+            <div class="mini-row"><span>Giá/giờ</span> <strong>5.000 đ</strong></div>
+            <div class="mini-row"><span>Giá ngày</span> <strong>10.000 đ</strong></div>
+            <div class="mini-row last"><span>Giá tháng</span> <strong>100.000 đ</strong></div>
+        </div>
+        <!-- Ô tô -->
+        <div class="mini-card card-purple-blue">
+            <div class="mini-title"><i class="fas fa-bolt"></i> Ô tô</div>
+            <div class="mini-row"><span>Giá/giờ</span> <strong>20.000 đ</strong></div>
+            <div class="mini-row"><span>Giá ngày</span> <strong>50.000 đ</strong></div>
+            <div class="mini-row last"><span>Giá tháng</span> <strong>500.000 đ</strong></div>
+        </div>
+    </div>
+</div>

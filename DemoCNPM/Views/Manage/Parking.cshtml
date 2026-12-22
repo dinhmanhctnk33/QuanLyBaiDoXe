@@ -1,0 +1,196 @@
+﻿@* @{
+    ViewData["Title"] = "Parking";
+}
+@section Styles{
+    <link rel="stylesheet" href="~/css/parking.css" />
+}
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-5">
+        <div>
+            <h2 class="font-weight-bold text-dark">SƠ ĐỒ KHU VỰC BÃI XE</h2>
+            <p class="text-muted">Cập nhật trạng thái chỗ trống thời gian thực</p>
+        </div>
+        <button class="btn btn-white shadow-sm border px-4 py-2" onclick="location.reload()">
+            <i class="fas fa-sync-alt mr-2"></i> Làm mới
+        </button>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-4 mb-4">
+            <div class="card zone-card shadow-sm border-oto">
+                <div class="card-body p-4">
+                    <div class="d-flex justify-content-between">
+                        <div class="icon-box bg-oto"><i class="fas fa-car"></i></div>
+                        <span class="badge badge-pill badge-primary h-50">Khu A</span>
+                    </div>
+                    <h5 class="font-weight-bold">BÃI XE Ô TÔ</h5>
+                    <p class="text-muted small">Vị trí: Tầng 1 & Sân sau</p>
+
+                    <div class="my-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small font-weight-bold">Đã đỗ: 85</span>
+                            <span class="small text-muted">Tổng: 100</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-primary" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <div>
+                            <span class="h4 font-weight-bold text-primary">15</span>
+                            <span class="text-muted small">chỗ trống</span>
+                        </div>
+                        <button class="btn btn-sm btn-outline-primary px-3">Chi tiết</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-4">
+            <div class="card zone-card shadow-sm border-xemay">
+                <div class="card-body p-4">
+                    <div class="d-flex justify-content-between">
+                        <div class="icon-box bg-xemay"><i class="fas fa-motorcycle"></i></div>
+                        <span class="badge badge-pill badge-success h-50">Khu B</span>
+                    </div>
+                    <h5 class="font-weight-bold">BÃI XE MÁY</h5>
+                    <p class="text-muted small">Vị trí: Hầm B1 & B2</p>
+
+                    <div class="my-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small font-weight-bold">Đã đỗ: 120</span>
+                            <span class="small text-muted">Tổng: 300</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-success" style="width: 40%"></div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <div>
+                            <span class="h4 font-weight-bold text-success">180</span>
+                            <span class="text-muted small">chỗ trống</span>
+                        </div>
+                        <button class="btn btn-sm btn-outline-success px-3">Chi tiết</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-4">
+            <div class="card zone-card shadow-sm border-xedap">
+                <div class="card-body p-4">
+                    <div class="d-flex justify-content-between">
+                        <div class="icon-box bg-xedap"><i class="fas fa-bicycle"></i></div>
+                        <span class="badge badge-pill badge-warning h-50 text-white">Khu C</span>
+                    </div>
+                    <h5 class="font-weight-bold">BÃI XE ĐẠP</h5>
+                    <p class="text-muted small">Vị trí: Sân trước cổng</p>
+
+                    <div class="my-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small font-weight-bold">Đã đỗ: 10</span>
+                            <span class="small text-muted">Tổng: 50</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning" style="width: 20%"></div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <div>
+                            <span class="h4 font-weight-bold text-warning">40</span>
+                            <span class="text-muted small">chỗ trống</span>
+                        </div>
+                        <button class="btn btn-sm btn-outline-warning px-3">Chi tiết</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> *@
+@model IEnumerable<DemoCNPM.Models.VeGuiXe>
+@{
+    ViewData["Title"] = "Sơ đồ bãi xe";
+    // Ép kiểu danh sách khu vực từ ViewBag
+    var danhSachKhuVuc = ViewBag.KhuVuc as List<DemoCNPM.Models.ViTriDo>;
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/parking.css" />
+}
+
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-5">
+        <div>
+            <h2 class="font-weight-bold text-dark">SƠ ĐỒ KHU VỰC BÃI XE</h2>
+            <p class="text-muted">Cập nhật trạng thái chỗ trống thời gian thực</p>
+        </div>
+        <div class="d-flex" style="gap: 10px;">
+            @* Nút chạy QuickSeed để nạp dữ liệu nếu bảng trống *@
+            <form asp-action="QuickSeed" method="post">
+                <button type="submit" class="btn btn-outline-danger shadow-sm">
+                    <i class="fas fa-database mr-2"></i> Khởi tạo dữ liệu
+                </button>
+            </form>
+            <button class="btn btn-white shadow-sm border px-4 py-2" onclick="location.reload()">
+                <i class="fas fa-sync-alt mr-2"></i> Làm mới
+            </button>
+        </div>
+    </div>
+
+    <div class="row">
+        @if (danhSachKhuVuc != null && danhSachKhuVuc.Any())
+        {
+            foreach (var khu in danhSachKhuVuc)
+            {
+                // Tính toán phần trăm và màu sắc động theo loại xe
+                var phanTram = (khu.SoChoDaDo * 100) / (khu.TongSoCho > 0 ? khu.TongSoCho : 1);
+                var classMau = khu.TenKhu.Contains("A") ? "primary" : (khu.TenKhu.Contains("B") ? "success" : "warning");
+                var iconKhu = khu.TenKhu.Contains("A") ? "fa-car" : (khu.TenKhu.Contains("B") ? "fa-motorcycle" : "fa-bicycle");
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card zone-card shadow-sm border-@classMau">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between">
+                                <div class="icon-box bg-@classMau text-white p-3 rounded shadow-sm">
+                                    <i class="fas @iconKhu"></i>
+                                </div>
+                                <span class="badge badge-pill badge-@classMau h-50">@khu.TenKhu</span>
+                            </div>
+                            <h5 class="font-weight-bold mt-3">@khu.LoaiPhuongTien.ToUpper()</h5>
+                            <p class="text-muted small">Vị trí: Hệ thống quản lý @khu.TenKhu</p>
+
+                            <div class="my-4">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="small font-weight-bold">Đã đỗ: @khu.SoChoDaDo</span>
+                                    <span class="small text-muted">Tổng: @khu.TongSoCho</span>
+                                </div>
+                                <div class="progress" style="height: 10px;">
+                                    <div class="progress-bar bg-@classMau" style="width: @phanTram%"></div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <div>
+                                    <span class="h4 font-weight-bold text-@classMau">@(khu.TongSoCho - khu.SoChoDaDo)</span>
+                                    <span class="text-muted small"> chỗ trống</span>
+                                </div>
+                                <a asp-action="Details" asp-route-id="@khu.TenKhu" class="btn btn-sm btn-outline-@classMau px-3">Chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <div class="alert alert-info">
+                    Chưa có dữ liệu khu vực. Vui lòng nhấn nút <strong>Khởi tạo dữ liệu</strong> phía trên.
+                </div>
+            </div>
+        }
+    </div>
+</div>

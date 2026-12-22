@@ -1,0 +1,299 @@
+﻿/* --- CSS RESET & CÀI ĐẶT CHUNG --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden; /* Giữ giao diện không bị cuộn */
+}
+
+.login-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/* --- PHẦN BÊN TRÁI (INFO SECTION) --- */
+.info-section {
+    flex: 1; /* Chiếm 50% chiều rộng */
+    background-color: #031525; /* Màu nền xanh đen đậm */
+    color: white;
+    padding: 60px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative; /* Để định vị các vòng tròn trang trí */
+    overflow: hidden;
+}
+
+.info-content {
+    z-index: 2; /* Nổi lên trên các vòng tròn trang trí */
+}
+
+/* Logo */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 80px;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #0c66d6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-subtext {
+    font-size: 13px;
+    color: #a0aab5;
+}
+
+/* Tiêu đề chính */
+.main-title {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.main-desc {
+    color: #a0aab5;
+    font-size: 16px;
+    margin-bottom: 60px;
+    max-width: 500px;
+}
+
+/* Danh sách tính năng */
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.feature-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #1a2c3d; /* Màu nền icon mờ */
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #0c66d6; /* Màu icon xanh */
+    flex-shrink: 0;
+}
+
+.feature-text strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 3px;
+}
+
+.feature-text p {
+    color: #a0aab5;
+    font-size: 14px;
+}
+
+/* Vòng tròn trang trí mờ */
+.circle-decoration {
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgba(12, 102, 214, 0.05); /* Xanh rất mờ */
+    z-index: 1;
+}
+
+.circle-1 {
+    width: 300px;
+    height: 300px;
+    top: -50px;
+    left: -100px;
+}
+
+.circle-2 {
+    width: 400px;
+    height: 400px;
+    bottom: -150px;
+    right: 50px;
+}
+
+.footer-left {
+    font-size: 13px;
+    color: #707881;
+    z-index: 2;
+}
+
+/* --- PHẦN BÊN PHẢI (FORM SECTION) --- */
+.form-section {
+    flex: 1; /* Chiếm 50% chiều rộng */
+    background-color: #f1f3f5; /* Màu nền xám nhạt */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+.login-box {
+    background-color: white;
+    padding: 50px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+    .login-box h2 {
+        font-size: 28px;
+        color: #1a1a1a;
+        margin-bottom: 10px;
+    }
+
+.login-subtitle {
+    color: #707881;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+/* Style cho các ô nhập liệu (Tài khoản, Mật khẩu) */
+.input-group {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+    .input-group label {
+        display: block;
+        font-weight: 600;
+        font-size: 14px;
+        color: #1a1a1a;
+        margin-bottom: 8px;
+    }
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0aab5;
+    font-size: 16px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 15px 15px 45px; /* Padding trái nhiều hơn để chừa chỗ cho icon */
+    border: 1px solid #dbe0e6;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #1a1a1a;
+    transition: 0.2s;
+}
+
+    .input-group input:focus {
+        outline: none;
+        border-color: #0c66d6;
+        box-shadow: 0 0 0 3px rgba(12, 102, 214, 0.1);
+    }
+
+    .input-group input::placeholder {
+        color: #a0aab5;
+    }
+
+/* Nút Đăng nhập */
+.btn-signin {
+    width: 100%;
+    padding: 15px;
+    background-color: #0c66d6; /* Màu xanh đậm */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.2s;
+    margin-bottom: 30px;
+}
+
+    .btn-signin:hover {
+        background-color: #0a56b7;
+    }
+
+/* Chữ Điều khoản */
+.terms-text {
+    font-size: 13px;
+    color: #707881;
+    line-height: 1.6;
+}
+
+    .terms-text a {
+        color: #0c66d6;
+        text-decoration: none;
+    }
+
+        .terms-text a:hover {
+            text-decoration: underline;
+        }
+
+.footer-right {
+    position: absolute;
+    bottom: 30px;
+    font-size: 13px;
+    color: #707881;
+}
+
+/* --- RESPONSIVE (Cho màn hình nhỏ) --- */
+@media (max-width: 1024px) {
+    .info-section {
+        padding: 40px;
+    }
+
+    .main-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column; /* Chuyển thành 1 cột */
+        overflow-y: auto;
+    }
+
+    .info-section {
+        display: none; /* Ẩn phần thông tin trên điện thoại */
+    }
+
+    .form-section {
+        height: 100vh;
+        padding: 20px;
+    }
+}

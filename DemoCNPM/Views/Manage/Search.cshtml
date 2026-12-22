@@ -1,0 +1,116 @@
+﻿@{
+    ViewData["Title"] = "Tra cứu xe";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/search.css" />
+}
+@model IEnumerable<DemoCNPM.Models.VeGuiXe> // Thay bằng đúng namespace của bạn
+
+<div class="search-page-container p-4">
+    <div class="search-header mb-4">
+        <h3 class="fw-bold"><i class="fas fa-search-location text-primary me-2"></i> Tra cứu lịch sử xe ra vào</h3>
+        <p class="text-muted">Nhập biển số xe để kiểm tra thông tin vé và thời gian lưu bãi</p>
+    </div>
+
+    <div class="search-box-wrapper mb-5">
+        <form asp-action="Search" method="get" class="search-form">
+            <div class="input-group-custom shadow-sm">
+                <i class="fas fa-barcode icon-input"></i>
+                <input type="text" name="licensePlate" value="@ViewBag.CurrentSearch" placeholder="Ví dụ: 30A-123.45" class="input-search" />
+                <button type="submit" class="btn-search">
+                    <i class="fas fa-search me-1"></i> Tìm kiếm
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div class="search-results-container">
+        <div class="result-card border-0 shadow-sm">
+            <div class="card-header-custom d-flex justify-content-between align-items-center">
+                <span class="fw-bold">Kết quả tra cứu</span>
+                <span class="badge-count">Tìm thấy @(Model?.Count() ?? 0) bản ghi</span>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-custom align-middle">
+                    <thead>
+                        <tr>
+                            <th>Mã vé</th>
+                            <th>Biển số</th>
+                            <th>Vị trí đỗ</th>
+                            <th>Loại xe</th>
+                            <th>Loại vé</th>
+                            <th>Giờ vào</th>
+                            <th>Giờ ra</th>
+                            <th>Trạng thái</th>
+                            <th>Thành tiền</th>
+                            <th class="text-center">Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model != null && Model.Any())
+                        {
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td><strong>#@item.MaLuotGui</strong></td>
+                                    <td class="plate-text fw-bold text-primary">@item.BienSoVao</td>
+
+                                    <td>
+                                        @if (item.ViTriDo != null)
+                                        {
+                                            <span class="badge bg-light text-dark border">
+                                                <i class="fas fa-map-marker-alt text-danger me-1"></i>
+                                                @* Giả sử trong bảng ViTriDo, cột chứa chữ 'B3' tên là TenViTri *@
+                                                @item.ViTriDo.TenKhu
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            @* Nếu không có dữ liệu bảng ViTriDo, nó sẽ hiện số ID dự phòng *@
+                                            <span class="text-muted">B@item.MaViTri</span>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        <span class="type-badge @(item.LoaiXe?.TenLoai == "Ô tô" ? "car" : "bike")">
+                                            @item.LoaiXe?.TenLoai
+                                        </span>
+                                    </td>
+                                    <td>
+                                        @if (item.LaVeThang == true)
+                                        {
+                                            <span class="ticket-badge ticket-month">Vé tháng</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="ticket-badge ticket-once">Vé lượt</span>
+                                        }
+                                    </td>
+                                    <td>@item.GioVao.ToString("dd/MM/yyyy HH:mm")</td>
+                                    <td>@(item.GioRa?.ToString("dd/MM/yyyy HH:mm") ?? "--:--")</td>
+                                    <td>
+                                        @if (item.GioRa == null)
+                                        {
+                                            <span class="status-badge status-in">Đang trong bãi</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="status-badge status-out">Đã ra</span>
+                                        }
+                                    </td>
+                                    <td class="price-text fw-bold">@item.TongTien.ToString("N0")đ</td>
+                                    <td class="text-center">
+                                        <a onclick="xemChiTietLichSu(@item.MaLuotGui)" class="btn-view-ticket">
+                                            <i class="fas fa-eye"></i> Xem
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        @* ... phần else if giữ nguyên ... *@
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

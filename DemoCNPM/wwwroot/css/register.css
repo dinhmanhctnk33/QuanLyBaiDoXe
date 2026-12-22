@@ -1,0 +1,339 @@
+﻿/*body {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.register-card {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.logo-box {
+    background-color: #4e73df;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px 15px;
+    border: 1px solid #e3e6f0;
+}
+
+    .form-control:focus {
+        box-shadow: none;
+        border-color: #4e73df;
+    }
+
+.btn-primary {
+    background-color: #5a7bee;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+    .btn-primary:hover {
+        background-color: #3e59b3;
+        transform: translateY(-1px);
+    }
+*/
+/* --- GIỮ NGUYÊN PHẦN BODY --- */
+/*body {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}*/
+
+/* --- CHỈNH SỬA CARD THÀNH DẠNG NGANG --- */
+/*.register-card {
+    background: #fff;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 850px;*/ /* Tăng chiều rộng để nằm ngang */
+    /*display: flex;*/ /* Kích hoạt flexbox */
+    /*overflow: hidden;*/ /* Để bo góc không bị lẹm */
+    /*box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+}*/
+
+/* --- CHIA CỘT TRÁI (TIÊU ĐỀ) --- */
+/*.register-left {
+    background: #f8f9fc;*/ /* Màu nền nhẹ phân biệt */
+    /*padding: 3rem 2rem;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #e3e6f0;
+}*/
+
+/* --- CHIA CỘT PHẢI (FORM) --- */
+/*.register-right {
+    padding: 2.5rem;
+    width: 65%;
+}*/
+
+/* --- GIỮ NGUYÊN CÁC COMPONENT GỐC --- */
+/*.logo-box {
+    background-color: #4e73df;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px 15px;
+    border: 1px solid #e3e6f0;
+    font-size: 0.9rem;
+}
+
+    .form-control:focus {
+        box-shadow: none;
+        border-color: #4e73df;
+    }
+
+.btn-primary {
+    background-color: #5a7bee;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+    .btn-primary:hover {
+        background-color: #3e59b3;
+        transform: translateY(-1px);
+    }*/
+
+/* Responsive cho điện thoại (Tự động dọc lại) */
+/*@media (max-width: 768px) {
+    .register-card {
+        flex-direction: column;
+        max-width: 450px;
+    }
+
+    .register-left, .register-right {
+        width: 100%;
+    }
+
+    .register-left {
+        padding: 1.5rem;
+        border-right: none;
+        border-bottom: 1px solid #e3e6f0;
+    }
+}*/
+/* 1. Thiết lập nền tảng và Màu sắc chủ đạo */
+:root {
+    --primary-color: #4e73df;
+    --primary-dark: #224abe;
+    --secondary-bg: #f8f9fc;
+    --text-dark: #3a3b45;
+    --transition-base: all 0.3s ease;
+}
+
+body {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 2. Container chính và Card nằm ngang */
+.register-horizontal-container {
+    width: 100%;
+    max-width: 950px;
+    perspective: 1000px;
+}
+
+.register-card.horizontal {
+    background: #ffffff;
+    border-radius: 20px; /* Bo góc hiện đại */
+    display: flex;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    min-height: 600px;
+}
+
+/* 3. Cột trái: Brand/Thương hiệu (Màu xanh) */
+.card-side-brand {
+    background: linear-gradient(150deg, var(--primary-color) 10%, var(--primary-dark) 90%);
+    color: white;
+    width: 38%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+    .card-side-brand .logo-box {
+        background: rgba(255, 255, 255, 0.2);
+        width: 70px;
+        height: 70px;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 32px;
+        margin-bottom: 20px;
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+/* 4. Cột phải: Form nhập liệu (Trắng) */
+.card-side-form {
+    width: 62%;
+    padding: 45px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+
+    .card-side-form h5 {
+        color: var(--text-dark);
+        letter-spacing: 0.5px;
+        border-left: 4px solid var(--primary-color);
+        padding-left: 15px;
+    }
+
+/* 5. Định dạng Form và Input */
+.form-label {
+    margin-bottom: 0.4rem;
+    font-size: 0.85rem;
+    color: #4e505d !important;
+}
+
+.form-control {
+    border-radius: 10px;
+    padding: 12px 15px;
+    border: 1px solid #d1d3e2;
+    background-color: #fcfcfd;
+    transition: var(--transition-base);
+}
+
+    .form-control:focus {
+        background-color: #fff;
+        border-color: #bac8f3;
+        box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.1);
+    }
+
+/* Tùy chỉnh Input Group cho Tên đăng nhập */
+.input-group-text {
+    border-radius: 10px 0 0 10px;
+    background-color: #f8f9fc;
+    border: 1px solid #d1d3e2;
+    color: var(--primary-color);
+}
+
+.input-group .form-control {
+    border-radius: 0 10px 10px 0;
+}
+
+/* 6. Nút bấm Đăng ký */
+/*.btn-register-main {
+    background: linear-gradient(to right, #5a7bee, var(--primary-color));
+    border: none;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(78, 115, 223, 0.3);
+    transition: var(--transition-base);
+    margin-top: 10px;
+}
+
+    .btn-register-main:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(78, 115, 223, 0.4);
+        background: linear-gradient(to right, var(--primary-color), var(--primary-dark));
+    }*/
+.btn-register-main {
+    /* 1. KIỂU CHỮ (typography) CHUYÊN NGHIỆP */
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; /* Font sạch, hiện đại */
+    letter-spacing: 1px;
+    font-size: 1rem; /* Kích thước vừa phải, dễ đọc */
+    font-weight: 700; /* In đậm để tạo điểm nhấn */
+    text-transform: uppercase; /* Giữ nguyên in hoa để trang trọng */
+    letter-spacing: 1.5px; /* TĂNG khoảng cách giữa các chữ (QUAN TRỌNG NHẤT) */
+    /* 2. ĐỊNH DẠNG NÚT */
+    color: #ffffff; /* Chữ màu trắng trên nền xanh */
+    background: linear-gradient(to right, #4e73df 0%, #3e59b3 100%); /* Nền xanh gradient nhẹ sang trọng */
+    border: none;
+    border-radius: 10px; /* Bo góc nhẹ nhàng, hiện đại */
+    padding: 15px 30px; /* Khoảng cách đệm vừa đủ, không quá chật */
+    /* 3. HIỆU ỨNG VÀ TRẢI NGHIỆM */
+    box-shadow: 0 4px 15px rgba(78, 115, 223, 0.3); /* Bóng đổ nhẹ tạo khối */
+    transition: all 0.3s ease; /* Hiệu ứng mượt mà khi di chuột */
+    cursor: pointer;
+}
+
+    /* Hiệu ứng khi di chuột qua */
+    .btn-register-main:hover {
+        background: linear-gradient(to right, #3e59b3 0%, #4e73df 100%); /* Đảo ngược gradient */
+        box-shadow: 0 6px 20px rgba(78, 115, 223, 0.4); /* Bóng đổ đậm hơn */
+        transform: translateY(-1px); /* Nút nhấc nhẹ lên tạo cảm giác tương tác */
+    }
+
+/* 7. Đường kẻ ngang và Validation */
+hr {
+    border-top: 1px solid #eaecf4;
+    opacity: 1;
+}
+
+.text-danger.small {
+    font-size: 0.75rem;
+    margin-top: 4px;
+    display: block;
+}
+
+/* 8. Responsive cho Mobile và Tablet */
+@media (max-width: 850px) {
+    .register-card.horizontal {
+        flex-direction: column;
+        max-width: 500px;
+        min-height: auto;
+    }
+
+    .card-side-brand, .card-side-form {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .card-side-brand {
+        padding: 40px 20px;
+    }
+}

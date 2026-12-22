@@ -1,0 +1,115 @@
+﻿@{
+    ViewData["Title"] = "Quản lý doanh thu";
+}
+@section Styles{
+    <link rel="stylesheet" href="~/css/revenue.css"/>
+}
+@model RevViewModel
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+
+<div class="main-container">
+    <div class="d-flex justify-content-between align-items-center mb-5">
+        <div>
+            <h2 class="header-title"><i class="fas fa-chart-line text-primary me-3"></i>BÁO CÁO DOANH THU</h2>
+            <p class="text-muted mb-0">Hệ thống quản lý bãi xe thông minh</p>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+            <div class="bg-white p-2 rounded shadow-sm border d-flex align-items-center">
+                <input type="date" id="startDate" class="border-0 bg-transparent" value="DD-MM-YYYY">
+                <span class="px-2 text-muted">-</span>
+                <input type="date" id="endDate" class="border-0 bg-transparent" value="DD-MM-YYYY">
+            </div>
+
+            <button onclick="exportExcel()" class="btn-export">
+                <i class="fas fa-file-export"></i>
+                <span>Xuất báo cáo</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <div class="stat-card">
+                <div class="d-flex justify-content-between">
+                    <span class="stat-label">Tuần này</span>
+                    <span class="stat-trend trend-up">↑ 5.2%</span>
+                </div>
+                <div class="stat-value">@Model.TuanNay.ToString("N0")đ</div>
+                <div class="text-muted small">Vs tuần trước: 27.040k</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="stat-card">
+                <div class="d-flex justify-content-between">
+                    <span class="stat-label">Tháng này</span>
+                    <span class="stat-trend trend-up">↑ 12.8%</span>
+                </div>
+                <div class="stat-value">@Model.ThangNay.ToString("N0")đ</div>
+                <div class="text-muted small">Vs tháng trước: 133.200k</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="stat-card">
+                <div class="d-flex justify-content-between">
+                    <span class="stat-label">Năm nay</span>
+                    <span class="text-danger small fw-bold">↓ 2.1%</span>
+                </div>
+                <div class="stat-value">@( (Model.NamNay/1000000).ToString("F1") )M</div>
+                <div class="text-muted small">Vs năm 2025: 1.880.0M</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="report-card mt-5 shadow">
+        <div class="card-header py-3 bg-white">
+            <h6 class="m-0 font-weight-bold text-primary" align="center">Lịch sử giao dịch chi tiết</h6>
+        </div>
+
+        <div class="table-responsive-scroll" style="max-height: 450px; overflow-y: auto;">
+            <table class="table table-hover align-middle mb-0">
+                <thead style="position: sticky; top: 0; background: #fafbfc; z-index: 10;">
+                    <tr>
+                        <th class="ps-4">Mã GD</th>
+                        <th>Thời gian</th>
+                        <th>Loại vé</th>
+                        <th>Biển số</th>
+                        <th>Hình thức</th>
+                        <th class="text-end pe-4">Số tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.DanhSachGiaoDich)
+                    {
+                        <tr>
+                            <td class="ps-4 fw-bold">#@item.MaGD</td>
+                            <td>@item.ThoiGian.ToString("dd/MM/yyyy HH:mm")</td>
+                            <td>
+                                <span class="@(item.LoaiVe == "Vé tháng" ? "badge-ve-thang" : "badge-ve-luot")">
+                                    @item.LoaiVe
+                                </span>
+                            </td>
+                            <td class="plate-number" style="color: #0047AB; font-weight: 700;">@item.BienSo</td>
+                            <td>
+                                @if (item.HinhThuc == "Chuyển khoản")
+                                {
+                                    <i class="fas fa-qrcode text-muted me-2"></i>
+                                    @item.HinhThuc
+                                }
+                                else
+                                {
+                                    <i class="fas fa-money-bill-wave text-muted me-2"></i>
+                                    @item.HinhThuc
+                                }
+                            </td>
+                            <td class="text-end pe-4 fw-bold text-dark" style="font-size: 16px;">
+                                @item.SoTien.ToString("N0")đ
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

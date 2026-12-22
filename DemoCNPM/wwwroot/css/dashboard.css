@@ -1,0 +1,271 @@
+﻿:root {
+    --primary-blue: #0c66d6;
+    --dark-bg: #031525;
+    --sidebar-width: 260px;
+    --text-muted: #95a5a6;
+    --border-color: #eef2f6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    height: 100vh;
+    overflow: hidden;
+}
+
+*/ Container bao ngoài cùng */
+.app-wrapper {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Sidebar: Bỏ fixed để nó chiếm diện tích thực */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #041221;
+    flex-shrink: 0; /* Không cho sidebar bị bóp méo */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Vùng chứa nội dung chính (Index) */
+.main-layout-container {
+    flex: 1;
+    min-width: 0; /* Ép nội dung phải co lại theo Sidebar */
+    display: flex;
+    flex-direction: column;
+    background: #f8f9fc;
+}
+
+.app-wrapper {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    */ /* Cấm tràn toàn trang */
+}
+
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    background-color: #041221;
+    */ /* Không cho Sidebar bị bóp méo */
+    /*}*/
+    /*.sidebar {
+    width: var(--sidebar-width);
+    flex-shrink: 0;
+    background: var(--dark-bg);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    height: 100vh;
+}*/
+    /*.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #041221;
+    position: fixed;
+    left: 0;
+    top: 0;
+    color: white;*/
+    /* 2 DÒNG QUAN TRỌNG NHẤT ĐỂ ĐẨY FOOTER XUỐNG */
+    /*display: flex;
+    flex-direction: column;
+}*/
+.sidebar
+{
+    width: 260px;
+    height: 100vh;
+    background-color: #041221;
+    position: fixed;
+    display: flex;
+    flex-direction: column; /* Xếp các thành phần theo cột dọc */
+    color: white;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    padding: 0 20px 30px;
+    gap: 12px;
+    position: relative;
+}
+
+.logo-icon {
+    background: var(--primary-blue);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo-text {
+    color:white;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+    .logo-text span {
+        display: block;
+        font-size: 11px;
+        color: var(--text-muted);
+        font-weight: normal;
+    }
+
+.close-btn {
+    position: absolute;
+    right: 20px;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.menu-label {
+    padding: 15px 25px 5px;
+    font-size: 11px;
+    color: #516377;
+    font-weight: bold;
+}
+
+.nav-link {
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+    .nav-link.active {
+        background: var(--primary-blue);
+        color: white;
+        border-radius: 0 50px 50px 0;
+        margin-right: 20px;
+    }
+
+/* CHỈNH SỬA MENU GROUP & SUB-MENU */
+.menu-group {
+    margin-top: 10px;
+}
+
+.group-header {
+    padding: 10px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #ecf0f1;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+    .group-header:hover {
+        background: rgba(255,255,255,0.05);
+    }
+
+/* Mũi tên xoay khi mở */
+.arrow {
+    transition: transform 0.3s ease;
+}
+
+.menu-group.open .arrow {
+    transform: rotate(180deg);
+}
+
+/* Hiệu ứng ẩn hiện sub-menu mượt mà */
+.sub-menu {
+    padding-left: 20px;
+    max-height: 0; /* Mặc định ẩn bằng cách ép chiều cao về 0 */
+    overflow: hidden; /* Cắt phần nội dung tràn ra */
+    transition: max-height 0.3s ease-out; /* Tạo hiệu ứng trượt */
+}
+
+/* Khi group có class .open thì hiện sub-menu */
+.menu-group.open .sub-menu {
+    max-height: 500px; /* Cho phép mở rộng (để giá trị đủ lớn) */
+}
+
+.sub-menu a {
+    padding: 10px 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #95a5a6;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+    .sub-menu a:hover {
+        color: white;
+    }
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 20px;
+    overflow-y: auto;
+}
+/* Thẻ này sẽ đóng vai trò là "lò xo" đẩy footer xuống */
+.flex-grow-link {
+    flex-grow: 0; /* Mặc định */
+}
+
+/* Nếu bạn muốn đẩy footer xuống mà không có sidebar-content, 
+   hãy dùng margin-top: auto ngay tại sidebar-footer */
+.sidebar-footer {
+    margin-top: auto; /* DÒNG QUYẾT ĐỊNH: Đẩy footer xuống đáy nav */
+    width: 100%;
+    padding-bottom: 20px; /* Cách đáy một chút cho đẹp */
+}
+/* --- KHỐI FOOTER (PHẦN BẠN VỪA GỬI) --- */
+.sidebar-footer {
+    /* margin-top: auto kết hợp với flex-direction: column 
+       sẽ ép khối này nằm sát mép dưới cùng của sidebar */
+    margin-top: auto;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.2); /* Làm tối vùng footer một chút */
+}
+
+/* Tinh chỉnh nội dung bên trong footer */
+.user-info {
+    /* display: flex đã có trong style inline của bạn, 
+       nhưng nên đưa vào đây để dễ quản lý */
+    padding: 15px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-avatar {
+    flex-shrink: 0; /* Không cho avatar bị bóp méo */
+}
+
+.user-details {
+    overflow: hidden; /* Tránh tên quá dài làm vỡ layout */
+}
+
+    .user-details div {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis; /* Hiện dấu ... nếu tên quá dài */
+    }
+
+.logout-btn:hover {
+    transform: scale(1.15);
+    transition: 0.2s;
+}

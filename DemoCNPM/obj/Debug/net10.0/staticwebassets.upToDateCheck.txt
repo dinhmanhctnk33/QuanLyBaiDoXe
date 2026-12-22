@@ -1,0 +1,173 @@
+wwwroot\css\category.css
+wwwroot\css\create.css
+wwwroot\css\dashboard.css
+wwwroot\css\Infor.css
+wwwroot\css\login.css
+wwwroot\css\management.css
+wwwroot\css\monthlyTicket.css
+wwwroot\css\parking.css
+wwwroot\css\priceSettings.css
+wwwroot\css\register.css
+wwwroot\css\report.css
+wwwroot\css\revenue.css
+wwwroot\css\search.css
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\CapNhat.js
+wwwroot\js\dashboard.js
+wwwroot\js\exportExcel.js
+wwwroot\js\GiaHanVe.js
+wwwroot\js\Gio.js
+wwwroot\js\infor.js
+wwwroot\js\site.js
+wwwroot\js\TaoVe.js
+wwwroot\js\traCuuVe.js
+wwwroot\js\XemVe.js
+wwwroot\js\xemVeGui.js
+wwwroot\js\XoaVe.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\dashboard.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\favicon.ico
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\monthlyTicket.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\lib\jquery\LICENSE.txt
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\Infor.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\login.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\site.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\priceSettings.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\GiaHanVe.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\exportExcel.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\Gio.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\revenue.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\category.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\site.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\register.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\TaoVe.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\management.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\CapNhat.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\report.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\infor.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\search.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\create.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\dashboard.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\traCuuVe.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\XemVe.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\xemVeGui.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\js\XoaVe.js
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\wwwroot\css\parking.css

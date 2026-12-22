@@ -1,0 +1,909 @@
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\appsettings.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.staticwebassets.runtime.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.staticwebassets.endpoints.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.exe
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.deps.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.runtimeconfig.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.pdb
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.AssemblyInfoInputs.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.AssemblyInfo.cs
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.CoreCompileInputs.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.RazorAssemblyInfo.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.RazorAssemblyInfo.cs
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\scopedcss\bundle\DemoCNPM.styles.css
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\scopedcss\projectbundle\DemoCNPM.bundle.scp.css
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\u9kn9g1sul-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\x9n2aiy0zx-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\wmt6n691py-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\wyc3i3ju2a-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\dk7vrals4q-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\axkdnvj72r-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\57rjkgmhby-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\ardm31js1e-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\oz5llaei11-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\hc0xjz1i8l-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\2cobune8ei-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\yh22zm9hqw-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\1cmlhg9933-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\an2xtxvlih-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\bv8ysyfozc-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\j2lstfiwmn-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\4v7iid848d-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\cvl11s0c4g-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\uigxjyhgsv-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\15p4pm0wtd-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\jil3avgfmg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\7b7gbiw1hk-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\kiiry8h6z9-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\9hrjb5o8ii-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\abpablxeha-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\4xcuiijbm7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\hhyspgkfhk-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\vl9uvgh5b1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\p7ow39mzka-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\jkwmb0zl08-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\acypgibrr5-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\ljrfa6pfqz-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\xdx85bift1-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\9ay7hw6raf-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\wc6msaidem-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\4v6mtshu3e-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\1uigximhjv-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\v273j940r0-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\miy8rhhhan-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\zd5a75fijp-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\vt2j1fxb0c-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\rcjfzgmo1r-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\a2fxt5vvn1-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\pnmng1n78d-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\ex2qhxvg4h-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\mt4udsh2q1-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\cdeptugwkd-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\8bi753jq5z-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\32zbpfo6g2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\8rfdzpz351-{0}-356vix0kms-356vix0kms.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\rseqex9zl1-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\em6yyxitrw-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\b1c9a8h8eh-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\zsv37fidg0-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\jowzpmrkh8-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\7ljwz5kkcs-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\t4d8mr8xec-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\9s7eopfv5b-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\rzwcds2muq-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\vb6gmzx4hm-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\6n0v0cynbf-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\le8tbpjq7o-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\be6yphu7i8-{0}-v0qcphxth8-v0qcphxth8.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\258ozsbjh5-{0}-v0qcphxth8-v0qcphxth8.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\refint\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.pdb
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.genruntimeconfig.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\ref\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\gdkn5y8qt7-{0}-k37c4hudbz-k37c4hudbz.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\se8289yjv9-{0}-w8mjbb80jx-w8mjbb80jx.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.AssemblyReference.cache
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.Up2Date
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Humanizer.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\r3xh67f3dc-{0}-s9zlm5pm3k-s9zlm5pm3k.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\nbzq1gvh6y-{0}-0pdt411jfb-0pdt411jfb.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\sgcdw29kwp-{0}-ymytv542ig-ymytv542ig.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\okezhr6ssv-{0}-rku5hej1vy-rku5hej1vy.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\8q6nn6f4dk-{0}-mhlblccsft-mhlblccsft.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\d10xtwj7j9-{0}-m6wosljh6t-m6wosljh6t.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\gnsqdlt199-{0}-u5nwmkpe8s-u5nwmkpe8s.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\u82fv405cp-{0}-6rjlb8bqk8-6rjlb8bqk8.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\073buahgzl-{0}-g5s0royzyd-g5s0royzyd.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\exv4uszq4s-{0}-ityf2leva3-ityf2leva3.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\j7f4c76cgj-{0}-8dxrz29en0-8dxrz29en0.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\660tsi2j4t-{0}-vqfc9qhjgj-vqfc9qhjgj.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\nkejbqgvid-{0}-mqo06kidt9-mqo06kidt9.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\h09igh0jo1-{0}-gekfuuamq3-gekfuuamq3.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\orf5ohnv19-{0}-jyqpc22kn8-jyqpc22kn8.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\3ev0g9ubhi-{0}-42fvcmaqfk-42fvcmaqfk.gz
+C:\Users\FPT\source\repos\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\gyfjr0r2ee-{0}-h074jm85k7-h074jm85k7.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\appsettings.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.staticwebassets.runtime.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.staticwebassets.endpoints.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.exe
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.deps.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.runtimeconfig.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\DemoCNPM.pdb
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Humanizer.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.AssemblyReference.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.AssemblyInfoInputs.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.AssemblyInfo.cs
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.CoreCompileInputs.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.RazorAssemblyInfo.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.RazorAssemblyInfo.cs
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\scopedcss\bundle\DemoCNPM.styles.css
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\scopedcss\projectbundle\DemoCNPM.bundle.scp.css
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\nbzq1gvh6y-{0}-0pdt411jfb-0pdt411jfb.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\sgcdw29kwp-{0}-ymytv542ig-ymytv542ig.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\d10xtwj7j9-{0}-m6wosljh6t-m6wosljh6t.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\j7f4c76cgj-{0}-8dxrz29en0-8dxrz29en0.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\gyfjr0r2ee-{0}-h074jm85k7-h074jm85k7.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\gnsqdlt199-{0}-u5nwmkpe8s-u5nwmkpe8s.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\okezhr6ssv-{0}-rku5hej1vy-rku5hej1vy.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\gdkn5y8qt7-{0}-k37c4hudbz-k37c4hudbz.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\073buahgzl-{0}-g5s0royzyd-g5s0royzyd.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\u82fv405cp-{0}-6rjlb8bqk8-6rjlb8bqk8.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\u9kn9g1sul-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\x9n2aiy0zx-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\660tsi2j4t-{0}-vqfc9qhjgj-vqfc9qhjgj.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\se8289yjv9-{0}-w8mjbb80jx-w8mjbb80jx.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\nkejbqgvid-{0}-mqo06kidt9-mqo06kidt9.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\exv4uszq4s-{0}-ityf2leva3-ityf2leva3.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\r3xh67f3dc-{0}-s9zlm5pm3k-s9zlm5pm3k.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\wmt6n691py-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\8q6nn6f4dk-{0}-mhlblccsft-mhlblccsft.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\orf5ohnv19-{0}-jyqpc22kn8-jyqpc22kn8.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\h09igh0jo1-{0}-gekfuuamq3-gekfuuamq3.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\wyc3i3ju2a-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\dk7vrals4q-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\axkdnvj72r-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\57rjkgmhby-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\ardm31js1e-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\oz5llaei11-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\hc0xjz1i8l-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\2cobune8ei-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\yh22zm9hqw-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\1cmlhg9933-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\an2xtxvlih-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\bv8ysyfozc-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\j2lstfiwmn-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\4v7iid848d-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\cvl11s0c4g-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\uigxjyhgsv-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\15p4pm0wtd-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\jil3avgfmg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\7b7gbiw1hk-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\kiiry8h6z9-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\9hrjb5o8ii-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\abpablxeha-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\4xcuiijbm7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\hhyspgkfhk-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\vl9uvgh5b1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\p7ow39mzka-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\jkwmb0zl08-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\acypgibrr5-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\ljrfa6pfqz-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\xdx85bift1-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\9ay7hw6raf-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\wc6msaidem-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\4v6mtshu3e-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\1uigximhjv-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\v273j940r0-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\miy8rhhhan-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\zd5a75fijp-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\vt2j1fxb0c-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\rcjfzgmo1r-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\a2fxt5vvn1-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\pnmng1n78d-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\ex2qhxvg4h-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\mt4udsh2q1-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\cdeptugwkd-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\8bi753jq5z-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\32zbpfo6g2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\8rfdzpz351-{0}-356vix0kms-356vix0kms.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\rseqex9zl1-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\em6yyxitrw-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\b1c9a8h8eh-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\zsv37fidg0-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\jowzpmrkh8-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\7ljwz5kkcs-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\t4d8mr8xec-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\9s7eopfv5b-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\rzwcds2muq-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\vb6gmzx4hm-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\6n0v0cynbf-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\le8tbpjq7o-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\be6yphu7i8-{0}-v0qcphxth8-v0qcphxth8.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\258ozsbjh5-{0}-v0qcphxth8-v0qcphxth8.gz
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.Up2Date
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\refint\DemoCNPM.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.pdb
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\DemoCNPM.genruntimeconfig.cache
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\ref\DemoCNPM.dll
+C:\Users\This MC\Desktop\DemoCNPM\DemoCNPM\obj\Debug\net10.0\compressed\3ev0g9ubhi-{0}-afxqtu7l6b-afxqtu7l6b.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\appsettings.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\DemoCNPM.staticwebassets.runtime.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\DemoCNPM.staticwebassets.endpoints.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\DemoCNPM.exe
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\DemoCNPM.deps.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\DemoCNPM.runtimeconfig.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\DemoCNPM.pdb
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Humanizer.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.AssemblyReference.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.AssemblyInfoInputs.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.AssemblyInfo.cs
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.CoreCompileInputs.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.RazorAssemblyInfo.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.RazorAssemblyInfo.cs
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\scopedcss\bundle\DemoCNPM.styles.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\scopedcss\projectbundle\DemoCNPM.bundle.scp.css
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\nbzq1gvh6y-{0}-0pdt411jfb-0pdt411jfb.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\sgcdw29kwp-{0}-ymytv542ig-ymytv542ig.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\d10xtwj7j9-{0}-m6wosljh6t-m6wosljh6t.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\j7f4c76cgj-{0}-8dxrz29en0-8dxrz29en0.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\gyfjr0r2ee-{0}-h074jm85k7-h074jm85k7.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\gdkn5y8qt7-{0}-k37c4hudbz-k37c4hudbz.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\073buahgzl-{0}-g5s0royzyd-g5s0royzyd.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\u9kn9g1sul-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\x9n2aiy0zx-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\se8289yjv9-{0}-w8mjbb80jx-w8mjbb80jx.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\nkejbqgvid-{0}-mqo06kidt9-mqo06kidt9.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\exv4uszq4s-{0}-ityf2leva3-ityf2leva3.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\r3xh67f3dc-{0}-s9zlm5pm3k-s9zlm5pm3k.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\wmt6n691py-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\wyc3i3ju2a-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\dk7vrals4q-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\axkdnvj72r-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\57rjkgmhby-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\ardm31js1e-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\oz5llaei11-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\hc0xjz1i8l-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\2cobune8ei-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\yh22zm9hqw-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\1cmlhg9933-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\an2xtxvlih-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\bv8ysyfozc-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\j2lstfiwmn-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\4v7iid848d-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\cvl11s0c4g-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\uigxjyhgsv-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\15p4pm0wtd-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\jil3avgfmg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\7b7gbiw1hk-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\kiiry8h6z9-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\9hrjb5o8ii-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\abpablxeha-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\4xcuiijbm7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\hhyspgkfhk-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\vl9uvgh5b1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\p7ow39mzka-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\jkwmb0zl08-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\acypgibrr5-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\ljrfa6pfqz-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\xdx85bift1-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\9ay7hw6raf-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\wc6msaidem-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\4v6mtshu3e-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\1uigximhjv-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\v273j940r0-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\miy8rhhhan-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\zd5a75fijp-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\vt2j1fxb0c-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\rcjfzgmo1r-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\a2fxt5vvn1-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\pnmng1n78d-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\ex2qhxvg4h-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\mt4udsh2q1-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\cdeptugwkd-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\8bi753jq5z-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\32zbpfo6g2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\8rfdzpz351-{0}-356vix0kms-356vix0kms.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\rseqex9zl1-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\em6yyxitrw-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\b1c9a8h8eh-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\zsv37fidg0-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\jowzpmrkh8-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\7ljwz5kkcs-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\t4d8mr8xec-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\9s7eopfv5b-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\rzwcds2muq-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\vb6gmzx4hm-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\6n0v0cynbf-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\le8tbpjq7o-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\be6yphu7i8-{0}-v0qcphxth8-v0qcphxth8.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\258ozsbjh5-{0}-v0qcphxth8-v0qcphxth8.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.csproj.Up2Date
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\refint\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.pdb
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\DemoCNPM.genruntimeconfig.cache
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\ref\DemoCNPM.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\EPPlus.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Drawing.Common.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\bin\Debug\net10.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\3ev0g9ubhi-{0}-l5y6gp56u9-l5y6gp56u9.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\gnsqdlt199-{0}-4oopt6g0el-4oopt6g0el.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\622g82afir-{0}-v2ujlgka5u-v2ujlgka5u.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\w30ba6pjai-{0}-afz8zfl0f5-afz8zfl0f5.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\u82fv405cp-{0}-h6wrsctebw-h6wrsctebw.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\660tsi2j4t-{0}-znpzw3lfch-znpzw3lfch.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\77ohn0ipuv-{0}-1a7ctslg43-1a7ctslg43.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\8q6nn6f4dk-{0}-gijx4khjfj-gijx4khjfj.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\aq3kl0xyt9-{0}-p1lhaz5fqp-p1lhaz5fqp.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\orf5ohnv19-{0}-yo34jm0zz9-yo34jm0zz9.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\utjrrwg3zz-{0}-sfjj1dl1kh-sfjj1dl1kh.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\h09igh0jo1-{0}-wesc0uqb2x-wesc0uqb2x.gz
+C:\Users\FPT\source\repos\DemoCNPM (1)\DemoCNPM\obj\Debug\net10.0\compressed\okezhr6ssv-{0}-z5r0fyoezt-z5r0fyoezt.gz

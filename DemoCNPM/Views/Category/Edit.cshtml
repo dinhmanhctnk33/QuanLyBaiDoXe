@@ -1,0 +1,61 @@
+﻿@model DemoCNPM.Models.LoaiXe
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/create.css" asp-append-version="true" />
+}
+
+<div class="form-container">
+    <div class="form-card">
+        <div class="form-header">
+            <div class="header-icon"">
+                <i class="fas fa-edit"></i>
+            </div>
+            <div class="header-text">
+                <h3>CHỈNH SỬA LOẠI XE</h3>
+                <p>Cập nhật lại tên hiển thị hoặc thay đổi đơn giá dịch vụ</p>
+            </div>
+        </div>
+
+        <form asp-action="Edit" asp-controller="Category" method="post" class="custom-form">
+            <div asp-validation-summary="All" class="text-danger" style="margin-bottom: 20px; font-weight: bold;"></div>
+
+            <input type="hidden" asp-for="MaLoaiXe" />
+
+            <div class="form-grid">
+                <div class="form-group full-width">
+                    <label>MÃ HỆ THỐNG (Không thể sửa)</label>
+                    <input class="form-input" value="@Model.MaLoaiXe" readonly style="background-color: #eaecf4; cursor: not-allowed;" />
+                </div>
+
+                <div class="form-group full-width">
+                    <label asp-for="TenLoai">TÊN LOẠI XE</label>
+                    <input asp-for="TenLoai" class="form-input" placeholder="Ví dụ: Ô tô con, Xe máy..." required />
+                    <span asp-validation-for="TenLoai" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="GiaLuot">ĐƠN GIÁ LƯỢT (VNĐ)</label>
+                    <div class="input-with-unit">
+                        <input asp-for="GiaLuot" type="number" class="form-input" />
+                        <span class="unit-label">VNĐ/lượt</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="GiaThang">ĐƠN GIÁ THÁNG (VNĐ)</label>
+                    <div class="input-with-unit">
+                        <input asp-for="GiaThang" type="number" class="form-input" />
+                        <span class="unit-label">VNĐ/tháng</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-footer">
+                <a asp-action="Category" asp-controller="Category" class="btn-cancel" ">Hủy bỏ</a>
+                <button type="submit" class="btn-submit" style="background: #f6c23e;">
+                    <i class="fas fa-save"></i> Cập nhật thay đổi
+                </button>
+            </div>
+        </form>
+    </div>
+</div>

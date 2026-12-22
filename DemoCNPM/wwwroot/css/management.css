@@ -1,0 +1,261 @@
+﻿
+/* MAIN CONTENT */
+.main-content {
+    flex: 1; /* Tự động chiếm toàn bộ chiều rộng còn lại sau Sidebar */
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* Khóa chiều cao bằng màn hình */
+    min-width: 0; /* Ngăn chặn nội dung con (grid) đẩy bung khung ngang */
+    overflow: hidden; /* Không cho phép tràn toàn cục */
+    background: #f8f9fc;
+}
+/*.topbar {
+    width: 100%;*/ /* Bây giờ nó sẽ chỉ rộng bằng phần còn lại sau Sidebar */
+    /*height: 70px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    border-bottom: 1px solid #e3e6f0;
+}*/
+.topbar {
+    flex-shrink: 0; /* Không cho phép header bị co lại khi nội dung bên dưới nhiều */
+    height: 70px;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    border-bottom: 1px solid #e3e6f0;
+}
+/*.topbar {
+    flex-shrink: 0;
+    height: 70px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    border-bottom: 1px solid var(--border-color);
+    z-index: 10;
+}*/
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.time-box {
+    text-align: right;
+    font-size: 13px;
+    color: #2c3e50;
+}
+
+.time {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/*.content-scroll {
+    padding: 25px 30px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex: 1; 
+    display: block;
+}
+*/
+.content-scroll {
+    flex: 1; /* Chiếm toàn bộ không gian còn lại sau Header */
+    overflow-y: auto; /* Chỉ hiện thanh cuộn dọc ở đây */
+    overflow-x: hidden; /* Cấm tuyệt đối cuộn ngang */
+    padding: 25px 30px;
+}
+/* BANNER */
+.welcome-banner {
+    background: var(--primary-blue);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.banner-text p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.banner-text h1 {
+    font-size: 28px;
+    margin: 5px 0;
+}
+
+.banner-text span {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.banner-logo {
+    width: 60px;
+    height: 60px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* CARDS */
+/*.stats-grid, .quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}*/
+.stats-grid, .quick-grid {
+    display: grid;
+    /* Dùng auto-fit để các card tự co lại hoặc nhảy dòng thay vì đẩy tràn màn hình */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+    width: 100%; /* Đảm bảo grid không rộng hơn cha */
+}
+.stat-card, .quick-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.card-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.blue {
+    background: #eef5ff;
+    color: #0c66d6;
+}
+
+.green {
+    background: #ecfdf5;
+    color: #10b981;
+}
+
+.purple {
+    background: #f5f3ff;
+    color: #8b5cf6;
+}
+
+.orange {
+    background: #fff7ed;
+    color: #f97316;
+}
+
+.card-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.card-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+}
+
+.card-sub {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 4px;
+}
+
+/* QUICK ACCESS */
+.section-title {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.quick-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.arrow-link {
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+.quick-card h4 {
+    font-size: 15px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.quick-card p {
+    font-size: 13px;
+    color: #64748b;
+}
+/* Loại bỏ gạch chân mặc định và chuẩn bị cho hiệu ứng */
+.quick-grid a {
+    text-decoration: none !important;
+    color: inherit;
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Tạo độ mượt */
+}
+
+    /* Hiệu ứng khi Hover vào thẻ <a> bao ngoài */
+    .quick-grid a:hover {
+        transform: translateY(-8px); /* Nhích card lên trên 8px */
+    }
+
+        .quick-grid a:hover .quick-card {
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15); /* Đổ bóng sâu hơn */
+            border-color: transparent; /* Ẩn viền nếu có */
+            background-color: #fff; /* Đảm bảo nền trắng nổi bật */
+        }
+
+        /* Hiệu ứng cho Icon bên trong khi Hover */
+        .quick-grid a:hover .card-icon {
+            transform: scale(1.15) rotate(5deg); /* Phóng to và xoay nhẹ icon */
+            transition: transform 0.3s ease;
+        }
+
+        /* Hiệu ứng cho mũi tên nhỏ */
+        .quick-grid a:hover .arrow-link {
+            color: #007bff; /* Đổi màu mũi tên */
+            transform: translate(3px, -3px); /* Mũi tên nhích ra ngoài */
+            transition: all 0.3s ease;
+        }
+
+/* Cấu trúc gốc của quick-card cần có transition để mượt */
+.quick-card {
+    transition: all 0.3s ease;
+    border: 1px solid #eee; /* Viền nhẹ mặc định */
+}
+
+.empty-notice {
+    margin-top: 20px;
+    text-align: center;
+    padding: 40px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    color: #64748b;
+    font-size: 14px;
+}
